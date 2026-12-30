@@ -15,8 +15,26 @@ A read-only industrial machine monitoring and analysis platform.
 - Explore machine learning where justified by the data.
 
 ## Current Stage
-Phase 0 — Project and Data Audit
+Phase 0 ï¿½ Project and Data Audit
 
 ## Safety
 This project is intended for read-only monitoring and analysis.
 No machine-control functionality is planned.
+
+## Phase 1 â€” Data Foundation
+
+Phase 1 adds a read-only Python data pipeline for the simulated dataset.
+The dataset is simulated data, not real ShopSabre or WinCNC telemetry.
+
+- Pipeline, validation rules, processed format, and clean-environment setup: `docs/data_pipeline.md`
+- Phase 1 report: `reports/phase1_data_foundation.md`
+
+Quick start from the repository root (Python 3.11+, standard library only):
+
+```bash
+python -m machine_intelligence validate
+python -m machine_intelligence run
+python -m unittest discover -s tests -t . -v
+```
+
+Generated outputs are written to the Git-ignored `data/processed/` folder.

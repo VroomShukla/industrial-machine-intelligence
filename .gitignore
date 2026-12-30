@@ -9,3 +9,8 @@ data/processed/*
 !data/processed/.gitkeep
 .DS_Store
 Thumbs.db
+
+# Python packaging/build outputs
+*.egg-info/
+build/
+dist/
