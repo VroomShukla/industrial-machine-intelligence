@@ -6,9 +6,11 @@ venv/
 data/raw/*
 data/processed/*
 data/analysis/*
+data/baselines/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/analysis/.gitkeep
+!data/baselines/.gitkeep
 .DS_Store
 Thumbs.db
 

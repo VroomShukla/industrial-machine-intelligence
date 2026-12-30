@@ -15,7 +15,7 @@ A read-only industrial machine monitoring and analysis platform.
 - Explore machine learning where justified by the data.
 
 ## Current Stage
-Phase 2 — Machine Behavior Analysis (complete for the stated scope; Phase 3 not started)
+Phase 3 — Statistical Baselines (complete for the stated scope; Phase 4 not started)
 
 ## Safety
 This project is intended for read-only monitoring and analysis.
@@ -48,5 +48,17 @@ python -m machine_intelligence analyze
 python -m unittest discover -s tests -t . -v
 ```
 
-Generated data stays in the Git-ignored `data/processed/` and `data/analysis/` folders.
+Generated data stays in the Git-ignored `data/processed/`, `data/analysis/`, and `data/baselines/` folders.
 All results describe the simulated dataset only.
+
+## Phase 3 — Statistical Baselines
+
+Phase 3 evaluates transparent statistical baselines on the processed data: a simple per-machine z-score baseline, a robust median/MAD method, and a causal within-session rolling robust method. It keeps the two simulated machines separate, splits sessions chronologically into training and evaluation sets, fits models and thresholds on training sessions only, and evaluates on later sessions. Synthetic labels never enter fitting or threshold selection; they are used only for evaluation and a post-fitting diagnostic of training rows flagged at the 5% threshold.
+
+- Methods, split, metrics, false positives, missed detections, limitations, and reproducibility: `reports/phase3_statistical_baselines.md`
+- Figures: `reports/figures/phase3_method_metrics.svg` and `reports/figures/phase3_event_detection.svg`
+- Numeric outputs (Git-ignored): `data/baselines/`
+
+```bash
+python -m machine_intelligence baselines
+```

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="672" viewBox="0 0 1400 672" role="img">
+<title>Phase 3 Figure 1. Statistical baseline metrics by simulated machine</title>
+<desc>Grouped bars of row-level precision, recall, F1, false-positive rate, and event recall for three statistical detection methods on each simulated machine at the 5% training alarm budget.</desc>
+<rect x="0" y="0" width="1400" height="672" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Phase 3 Figure 1. Statistical baseline metrics by simulated machine</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Primary operating point: threshold at the 95th percentile of training scores (5% training alarm budget). Bars use evaluation sessions only.</text>
+<rect x="28.00" y="68.00" width="12.00" height="11.00" fill="#2563eb" rx="2.00"/>
+<text x="45.00" y="78.00" font-size="10.00" fill="#1f2937">Precision</text>
+<rect x="160.00" y="68.00" width="12.00" height="11.00" fill="#0d9488" rx="2.00"/>
+<text x="177.00" y="78.00" font-size="10.00" fill="#1f2937">Recall</text>
+<rect x="292.00" y="68.00" width="12.00" height="11.00" fill="#7c3aed" rx="2.00"/>
+<text x="309.00" y="78.00" font-size="10.00" fill="#1f2937">F1</text>
+<rect x="424.00" y="68.00" width="12.00" height="11.00" fill="#dc2626" rx="2.00"/>
+<text x="441.00" y="78.00" font-size="10.00" fill="#1f2937">FPR</text>
+<rect x="556.00" y="68.00" width="12.00" height="11.00" fill="#d97706" rx="2.00"/>
+<text x="573.00" y="78.00" font-size="10.00" fill="#1f2937">Event recall</text>
+<line x1="310.00" y1="96.00" x2="310.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="310.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0.0</text>
+<line x1="513.00" y1="96.00" x2="513.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="513.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0.2</text>
+<line x1="716.00" y1="96.00" x2="716.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="716.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0.4</text>
+<line x1="919.00" y1="96.00" x2="919.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="919.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0.6</text>
+<line x1="1122.00" y1="96.00" x2="1122.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="1122.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0.8</text>
+<line x1="1325.00" y1="96.00" x2="1325.00" y2="578.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="1325.00" y="592.00" font-size="8.50" fill="#6b7280" text-anchor="middle">1.0</text>
+<text x="817.50" y="608.00" font-size="10.00" fill="#6b7280" text-anchor="middle">Metric value (0-1); FPR = row-level false-positive rate</text>
+<line x1="310.00" y1="578.00" x2="1325.00" y2="578.00" stroke="#9ca3af" stroke-width="1.00"/>
+<rect x="28.00" y="108.00" width="11.00" height="11.00" fill="#2563eb" rx="2.00"/>
+<text x="45.00" y="118.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated lathe (SIM-LATHE-001)</text>
+<text x="300.00" y="157.00" font-size="10.00" fill="#1f2937" text-anchor="end">Global z-score (baseline)</text>
+<g><title>SIM-LATHE-001 / global_zscore / Precision: 0.5714; flagged rows 294, events 2/7</title><rect x="310.00" y="150.00" width="580.00" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="894.00" y="155.13" font-size="7.50" fill="#1f2937">0.571</text>
+<g><title>SIM-LATHE-001 / global_zscore / Recall: 0.1720; flagged rows 294, events 2/7</title><rect x="310.00" y="157.63" width="174.53" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="488.53" y="162.76" font-size="7.50" fill="#1f2937">0.172</text>
+<g><title>SIM-LATHE-001 / global_zscore / F1: 0.2644; flagged rows 294, events 2/7</title><rect x="310.00" y="165.26" width="268.32" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="582.32" y="170.39" font-size="7.50" fill="#1f2937">0.264</text>
+<g><title>SIM-LATHE-001 / global_zscore / FPR: 0.0260; flagged rows 294, events 2/7</title><rect x="310.00" y="172.89" width="26.42" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="340.42" y="178.02" font-size="7.50" fill="#1f2937">0.026</text>
+<g><title>SIM-LATHE-001 / global_zscore / Event recall: 0.2857; flagged rows 294, events 2/7</title><rect x="310.00" y="180.52" width="290.00" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="604.00" y="185.65" font-size="7.50" fill="#1f2937">0.286</text>
+<text x="300.00" y="205.00" font-size="10.00" fill="#1f2937" text-anchor="end">Robust median/MAD</text>
+<g><title>SIM-LATHE-001 / robust_mad / Precision: 0.9070; flagged rows 172, events 1/7</title><rect x="310.00" y="198.00" width="920.58" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="1234.58" y="203.13" font-size="7.50" fill="#1f2937">0.907</text>
+<g><title>SIM-LATHE-001 / robust_mad / Recall: 0.1597; flagged rows 172, events 1/7</title><rect x="310.00" y="205.63" width="162.07" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="476.07" y="210.76" font-size="7.50" fill="#1f2937">0.160</text>
+<g><title>SIM-LATHE-001 / robust_mad / F1: 0.2715; flagged rows 172, events 1/7</title><rect x="310.00" y="213.26" width="275.61" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="589.61" y="218.39" font-size="7.50" fill="#1f2937">0.272</text>
+<g><title>SIM-LATHE-001 / robust_mad / FPR: 0.0033; flagged rows 172, events 1/7</title><rect x="310.00" y="220.89" width="3.35" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="317.35" y="226.02" font-size="7.50" fill="#1f2937">0.003</text>
+<g><title>SIM-LATHE-001 / robust_mad / Event recall: 0.1429; flagged rows 172, events 1/7</title><rect x="310.00" y="228.52" width="145.00" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="459.00" y="233.65" font-size="7.50" fill="#1f2937">0.143</text>
+<text x="300.00" y="253.00" font-size="10.00" fill="#1f2937" text-anchor="end">Causal rolling 30 s</text>
+<g><title>SIM-LATHE-001 / rolling_robust / Precision: 0.2314; flagged rows 255, events 6/7</title><rect x="310.00" y="246.00" width="234.84" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="548.84" y="251.13" font-size="7.50" fill="#1f2937">0.231</text>
+<g><title>SIM-LATHE-001 / rolling_robust / Recall: 0.0604; flagged rows 255, events 6/7</title><rect x="310.00" y="253.63" width="61.29" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="375.29" y="258.76" font-size="7.50" fill="#1f2937">0.060</text>
+<g><title>SIM-LATHE-001 / rolling_robust / F1: 0.0958; flagged rows 255, events 6/7</title><rect x="310.00" y="261.26" width="97.22" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="411.22" y="266.39" font-size="7.50" fill="#1f2937">0.096</text>
+<g><title>SIM-LATHE-001 / rolling_robust / FPR: 0.0405; flagged rows 255, events 6/7</title><rect x="310.00" y="268.89" width="41.09" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="355.09" y="274.02" font-size="7.50" fill="#1f2937">0.040</text>
+<g><title>SIM-LATHE-001 / rolling_robust / Event recall: 0.8571; flagged rows 255, events 6/7</title><rect x="310.00" y="276.52" width="870.00" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="1184.00" y="281.65" font-size="7.50" fill="#1f2937">0.857</text>
+<rect x="28.00" y="300.00" width="11.00" height="11.00" fill="#d97706" rx="2.00"/>
+<text x="45.00" y="310.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated router (SIM-ROUTER-001)</text>
+<text x="300.00" y="349.00" font-size="10.00" fill="#1f2937" text-anchor="end">Global z-score (baseline)</text>
+<g><title>SIM-ROUTER-001 / global_zscore / Precision: 0.4323; flagged rows 1233, events 7/8</title><rect x="310.00" y="342.00" width="438.76" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="752.76" y="347.13" font-size="7.50" fill="#1f2937">0.432</text>
+<g><title>SIM-ROUTER-001 / global_zscore / Recall: 0.5225; flagged rows 1233, events 7/8</title><rect x="310.00" y="349.63" width="530.39" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="844.39" y="354.76" font-size="7.50" fill="#1f2937">0.523</text>
+<g><title>SIM-ROUTER-001 / global_zscore / F1: 0.4731; flagged rows 1233, events 7/8</title><rect x="310.00" y="357.26" width="480.24" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="794.24" y="362.39" font-size="7.50" fill="#1f2937">0.473</text>
+<g><title>SIM-ROUTER-001 / global_zscore / FPR: 0.1320; flagged rows 1233, events 7/8</title><rect x="310.00" y="364.89" width="133.98" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="447.98" y="370.02" font-size="7.50" fill="#1f2937">0.132</text>
+<g><title>SIM-ROUTER-001 / global_zscore / Event recall: 0.8750; flagged rows 1233, events 7/8</title><rect x="310.00" y="372.52" width="888.12" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="1202.12" y="377.65" font-size="7.50" fill="#1f2937">0.875</text>
+<text x="300.00" y="397.00" font-size="10.00" fill="#1f2937" text-anchor="end">Robust median/MAD</text>
+<g><title>SIM-ROUTER-001 / robust_mad / Precision: 0.4551; flagged rows 1114, events 7/8</title><rect x="310.00" y="390.00" width="461.94" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="775.94" y="395.13" font-size="7.50" fill="#1f2937">0.455</text>
+<g><title>SIM-ROUTER-001 / robust_mad / Recall: 0.4971; flagged rows 1114, events 7/8</title><rect x="310.00" y="397.63" width="504.51" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="818.51" y="402.76" font-size="7.50" fill="#1f2937">0.497</text>
+<g><title>SIM-ROUTER-001 / robust_mad / F1: 0.4752; flagged rows 1114, events 7/8</title><rect x="310.00" y="405.26" width="482.29" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="796.29" y="410.39" font-size="7.50" fill="#1f2937">0.475</text>
+<g><title>SIM-ROUTER-001 / robust_mad / FPR: 0.1145; flagged rows 1114, events 7/8</title><rect x="310.00" y="412.89" width="116.18" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="430.18" y="418.02" font-size="7.50" fill="#1f2937">0.114</text>
+<g><title>SIM-ROUTER-001 / robust_mad / Event recall: 0.8750; flagged rows 1114, events 7/8</title><rect x="310.00" y="420.52" width="888.12" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="1202.12" y="425.65" font-size="7.50" fill="#1f2937">0.875</text>
+<text x="300.00" y="445.00" font-size="10.00" fill="#1f2937" text-anchor="end">Causal rolling 30 s</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / Precision: 0.2329; flagged rows 219, events 7/8</title><rect x="310.00" y="438.00" width="236.37" height="6.13" fill="#2563eb" rx="1.00" opacity="0.90"/></g>
+<text x="550.37" y="443.13" font-size="7.50" fill="#1f2937">0.233</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / Recall: 0.0500; flagged rows 219, events 7/8</title><rect x="310.00" y="445.63" width="50.75" height="6.13" fill="#0d9488" rx="1.00" opacity="0.90"/></g>
+<text x="364.75" y="450.76" font-size="7.50" fill="#1f2937">0.050</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / F1: 0.0823; flagged rows 219, events 7/8</title><rect x="310.00" y="453.26" width="83.56" height="6.13" fill="#7c3aed" rx="1.00" opacity="0.90"/></g>
+<text x="397.56" y="458.39" font-size="7.50" fill="#1f2937">0.082</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / FPR: 0.0317; flagged rows 219, events 7/8</title><rect x="310.00" y="460.89" width="32.16" height="6.13" fill="#dc2626" rx="1.00" opacity="0.90"/></g>
+<text x="346.16" y="466.02" font-size="7.50" fill="#1f2937">0.032</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / Event recall: 0.8750; flagged rows 219, events 7/8</title><rect x="310.00" y="468.52" width="888.12" height="6.13" fill="#d97706" rx="1.00" opacity="0.90"/></g>
+<text x="1202.12" y="473.65" font-size="7.50" fill="#1f2937">0.875</text>
+<text x="28.00" y="626.00" font-size="10.00" fill="#6b7280">FPR is the false-positive rate over all non-active evaluation rows. Event recall is detected events / evaluation events; an event is detected by at least one flagged sample.</text>
+<text x="28.00" y="642.00" font-size="10.00" fill="#6b7280">Models and thresholds use training sessions only; synthetic labels never enter fitting or thresholds and are used only for evaluation and a post-fitting training diagnostic. Data is simulated (seed 42).</text>
+</g>
+</svg>

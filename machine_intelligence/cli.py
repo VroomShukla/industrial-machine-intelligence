@@ -7,6 +7,8 @@ import sys
 from pathlib import Path
 
 from .analysis import run_analysis
+from .baseline_analysis import run_baselines
+from .baselines import BaselineError, METHODS
 from .behavior import BehaviorError
 from .ingestion import IngestionError, ingest_csv
 from .pipeline import run_pipeline
@@ -17,6 +19,7 @@ from .validation import Issue, ValidationReport, validate_dataset
 DEFAULT_INPUT = Path("data/raw/event_simulated_seed42.csv")
 DEFAULT_OUTPUT_DIR = Path("data/processed")
 DEFAULT_ANALYSIS_DIR = Path("data/analysis")
+DEFAULT_BASELINES_DIR = Path("data/baselines")
 DEFAULT_FIGURES_DIR = Path("reports/figures")
 
 
@@ -143,10 +146,51 @@ def _cmd_analyze(args: argparse.Namespace) -> int:
     return 0
 
 
+def _format_optional(value: object, digits: int = 3) -> str:
+    return "n/a" if value is None else f"{float(value):.{digits}f}"
+
+
+def _cmd_baselines(args: argparse.Namespace) -> int:
+    try:
+        result = run_baselines(args.processed_dir, args.output_dir, args.figures_dir)
+    except (BaselineError, BehaviorError) as exc:
+        print(f"BASELINE ERROR: {exc}", file=sys.stderr)
+        return 1
+    summary = result.summary
+    dataset = summary["dataset"]
+    print("RESULT: BASELINES COMPLETE — Phase 3 outputs written.")
+    print(f"Processed input: {Path(args.processed_dir).as_posix()}")
+    print(f"Split rule: {summary['split']['rule']} (per machine)")
+    print(f"Rows: {dataset['row_count']}; training rows: {dataset['training_row_count']}; "
+          f"evaluation rows: {dataset['evaluation_row_count']}")
+    print(f"Primary training alarm budget: {100.0 * float(dataset['primary_train_alarm_rate']):.2f}%")
+    for machine_id, machine_metrics in summary["metrics"].items():  # type: ignore[union-attr]
+        for method in METHODS:
+            metric = machine_metrics[method]
+            events = metric["events"]
+            print(
+                f"  {machine_id} / {method}: flagged={metric['flagged_record_count']}, "
+                f"precision={_format_optional(metric['precision'])}, recall={_format_optional(metric['recall'])}, "
+                f"F1={_format_optional(metric['f1_score'])}, FPR={_format_optional(metric['false_positive_rate'], 4)}, "
+                f"events={events['detected_event_count']}/{events['eval_event_count']} "
+                f"(event recall {_format_optional(events['event_recall'])}), "
+                f"false-positive episodes={metric['false_positive_episodes']['count']}"
+            )
+    print(f"Analysis summary: {result.outputs['summary']}")
+    for name, path in result.outputs["csv"].items():  # type: ignore[union-attr]
+        print(f"CSV ({name}): {path}")
+    for path in result.outputs["figures"]:  # type: ignore[union-attr]
+        print(f"Figure: {path}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m machine_intelligence",
-        description="Machine data pipeline (Phase 1) and behavior analysis (Phase 2) for simulated CNC machine data. Read-only on raw input.",
+        description=(
+            "Machine data pipeline (Phase 1), behavior analysis (Phase 2), and statistical baselines "
+            "(Phase 3) for simulated CNC machine data. Read-only on raw input."
+        ),
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -170,6 +214,18 @@ def build_parser() -> argparse.ArgumentParser:
     analyze_parser.add_argument("--figures-dir", type=Path, default=DEFAULT_FIGURES_DIR,
                                 help="Directory for Phase 2 SVG figures.")
     analyze_parser.set_defaults(func=_cmd_analyze)
+
+    baselines_parser = subparsers.add_parser(
+        "baselines",
+        help="Fit and evaluate statistical baselines (Phase 3). Reads only processed data.",
+    )
+    baselines_parser.add_argument("--processed-dir", type=Path, default=DEFAULT_OUTPUT_DIR,
+                                  help="Directory with Phase 1 processed outputs.")
+    baselines_parser.add_argument("--output-dir", type=Path, default=DEFAULT_BASELINES_DIR,
+                                  help="Directory for Phase 3 JSON/CSV outputs.")
+    baselines_parser.add_argument("--figures-dir", type=Path, default=DEFAULT_FIGURES_DIR,
+                                  help="Directory for Phase 3 SVG figures.")
+    baselines_parser.set_defaults(func=_cmd_baselines)
     return parser
 
 
