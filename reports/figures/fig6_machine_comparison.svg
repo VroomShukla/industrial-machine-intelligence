@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img">
+<title>Figure 6. Machine comparison: active time, event mix, and session active share</title>
+<desc>Three panels comparing the simulated lathe and simulated router on active row share, event sessions, event types, and active share of eventful sessions.</desc>
+<rect x="0" y="0" width="1400" height="620" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Figure 6. Machine comparison: active time, event mix, and session active share</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Rates and counts from the processed dataset. Axis and bar colours identify the machine; panels A and B use the same two machine colours.</text>
+<rect x="28.00" y="66.00" width="12.00" height="12.00" fill="#2563eb" rx="2.00"/>
+<text x="46.00" y="76.00" font-size="10.50" fill="#1f2937">Simulated lathe (SIM-LATHE-001)</text>
+<rect x="358.00" y="66.00" width="12.00" height="12.00" fill="#d97706" rx="2.00"/>
+<text x="376.00" y="76.00" font-size="10.50" fill="#1f2937">Simulated router (SIM-ROUTER-001)</text>
+<text x="40.00" y="112.00" font-size="12.00" fill="#1f2937" font-weight="bold">A. Active rows and event sessions</text>
+<text x="492.00" y="112.00" font-size="12.00" fill="#1f2937" font-weight="bold">B. Distinct events by fault type</text>
+<text x="944.00" y="112.00" font-size="12.00" fill="#1f2937" font-weight="bold">C. Active share in sessions with events</text>
+<text x="50.00" y="330.00" font-size="10.00" fill="#6b7280" text-anchor="middle" transform="rotate(-90.00 50.00 330.00)">Percent</text>
+<line x1="84.00" y1="520.00" x2="444.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="77.00" y="523.00" font-size="8.50" fill="#6b7280" text-anchor="end">0</text>
+<line x1="84.00" y1="425.00" x2="444.00" y2="425.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="77.00" y="428.00" font-size="8.50" fill="#6b7280" text-anchor="end">25</text>
+<line x1="84.00" y1="330.00" x2="444.00" y2="330.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="77.00" y="333.00" font-size="8.50" fill="#6b7280" text-anchor="end">50</text>
+<line x1="84.00" y1="235.00" x2="444.00" y2="235.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="77.00" y="238.00" font-size="8.50" fill="#6b7280" text-anchor="end">75</text>
+<line x1="84.00" y1="140.00" x2="444.00" y2="140.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="77.00" y="143.00" font-size="8.50" fill="#6b7280" text-anchor="end">100</text>
+<line x1="84.00" y1="140.00" x2="84.00" y2="520.00" stroke="#9ca3af" stroke-width="1.00"/>
+<rect x="127.00" y="442.32" width="42.00" height="77.68" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="148.00" y="437.32" font-size="9.00" fill="#1f2937" text-anchor="middle">20.4%</text>
+<rect x="179.00" y="460.18" width="42.00" height="59.82" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="200.00" y="455.18" font-size="9.00" fill="#1f2937" text-anchor="middle">15.7%</text>
+<text x="174.00" y="536.00" font-size="9.00" fill="#1f2937" text-anchor="middle">Active rows</text>
+<text x="174.00" y="548.00" font-size="8.50" fill="#6b7280" text-anchor="middle">(of all rows)</text>
+<rect x="307.00" y="383.59" width="42.00" height="136.41" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="328.00" y="378.59" font-size="9.00" fill="#1f2937" text-anchor="middle">35.9%</text>
+<rect x="359.00" y="422.79" width="42.00" height="97.21" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="380.00" y="417.79" font-size="9.00" fill="#1f2937" text-anchor="middle">25.6%</text>
+<text x="354.00" y="536.00" font-size="9.00" fill="#1f2937" text-anchor="middle">Sessions with events</text>
+<text x="354.00" y="548.00" font-size="8.50" fill="#6b7280" text-anchor="middle">(of all sessions)</text>
+<line x1="536.00" y1="520.00" x2="896.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="523.00" font-size="8.50" fill="#6b7280" text-anchor="end">0</text>
+<line x1="536.00" y1="456.67" x2="896.00" y2="456.67" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="459.67" font-size="8.50" fill="#6b7280" text-anchor="end">1</text>
+<line x1="536.00" y1="393.33" x2="896.00" y2="393.33" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="396.33" font-size="8.50" fill="#6b7280" text-anchor="end">2</text>
+<line x1="536.00" y1="330.00" x2="896.00" y2="330.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="333.00" font-size="8.50" fill="#6b7280" text-anchor="end">3</text>
+<line x1="536.00" y1="266.67" x2="896.00" y2="266.67" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="269.67" font-size="8.50" fill="#6b7280" text-anchor="end">4</text>
+<line x1="536.00" y1="203.33" x2="896.00" y2="203.33" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="206.33" font-size="8.50" fill="#6b7280" text-anchor="end">5</text>
+<line x1="536.00" y1="140.00" x2="896.00" y2="140.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="529.00" y="143.00" font-size="8.50" fill="#6b7280" text-anchor="end">6</text>
+<line x1="536.00" y1="140.00" x2="536.00" y2="520.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="502.00" y="330.00" font-size="10.00" fill="#6b7280" text-anchor="middle" transform="rotate(-90.00 502.00 330.00)">Distinct events</text>
+<rect x="556.00" y="203.33" width="22.00" height="316.67" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="567.00" y="199.33" font-size="9.00" fill="#1f2937" text-anchor="middle">5</text>
+<rect x="584.00" y="266.67" width="22.00" height="253.33" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="595.00" y="262.67" font-size="9.00" fill="#1f2937" text-anchor="middle">4</text>
+<text x="581.00" y="536.00" font-size="8.50" fill="#1f2937" text-anchor="middle">inc. vibration</text>
+<rect x="646.00" y="203.33" width="22.00" height="316.67" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="657.00" y="199.33" font-size="9.00" fill="#1f2937" text-anchor="middle">5</text>
+<rect x="674.00" y="266.67" width="22.00" height="253.33" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="685.00" y="262.67" font-size="9.00" fill="#1f2937" text-anchor="middle">4</text>
+<text x="671.00" y="536.00" font-size="8.50" fill="#1f2937" text-anchor="middle">temp. anomaly</text>
+<rect x="736.00" y="203.33" width="22.00" height="316.67" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="747.00" y="199.33" font-size="9.00" fill="#1f2937" text-anchor="middle">5</text>
+<rect x="764.00" y="330.00" width="22.00" height="190.00" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="775.00" y="326.00" font-size="9.00" fill="#1f2937" text-anchor="middle">3</text>
+<text x="761.00" y="536.00" font-size="8.50" fill="#1f2937" text-anchor="middle">inc. current</text>
+<rect x="826.00" y="266.67" width="22.00" height="253.33" fill="#2563eb" rx="2.00" opacity="0.90"/>
+<text x="837.00" y="262.67" font-size="9.00" fill="#1f2937" text-anchor="middle">4</text>
+<rect x="854.00" y="266.67" width="22.00" height="253.33" fill="#d97706" rx="2.00" opacity="0.90"/>
+<text x="865.00" y="262.67" font-size="9.00" fill="#1f2937" text-anchor="middle">4</text>
+<text x="851.00" y="536.00" font-size="8.50" fill="#1f2937" text-anchor="middle">multi-sensor</text>
+<text x="1196.00" y="551.00" font-size="10.00" fill="#6b7280" text-anchor="middle">Active share of session (%)</text>
+<line x1="1044.00" y1="140.00" x2="1044.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1044.00" y1="520.00" x2="1044.00" y2="524.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1044.00" y="535.00" font-size="8.50" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="1120.00" y1="140.00" x2="1120.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1120.00" y1="520.00" x2="1120.00" y2="524.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1120.00" y="535.00" font-size="8.50" fill="#6b7280" text-anchor="middle">25</text>
+<line x1="1196.00" y1="140.00" x2="1196.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1196.00" y1="520.00" x2="1196.00" y2="524.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1196.00" y="535.00" font-size="8.50" fill="#6b7280" text-anchor="middle">50</text>
+<line x1="1272.00" y1="140.00" x2="1272.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1272.00" y1="520.00" x2="1272.00" y2="524.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1272.00" y="535.00" font-size="8.50" fill="#6b7280" text-anchor="middle">75</text>
+<line x1="1348.00" y1="140.00" x2="1348.00" y2="520.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1348.00" y1="520.00" x2="1348.00" y2="524.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1348.00" y="535.00" font-size="8.50" fill="#6b7280" text-anchor="middle">100</text>
+<line x1="1044.00" y1="520.00" x2="1348.00" y2="520.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1035.00" y="238.50" font-size="9.50" fill="#1f2937" text-anchor="end">Simulated lathe (14)</text>
+<circle cx="1122.81" cy="228.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1124.08" cy="231.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1145.08" cy="235.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1155.39" cy="238.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1199.92" cy="242.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1218.48" cy="228.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1218.67" cy="231.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1239.37" cy="235.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1255.56" cy="238.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1257.67" cy="242.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1266.15" cy="228.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1281.91" cy="231.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1286.89" cy="235.00" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1308.73" cy="238.50" r="4.60" fill="#2563eb" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<line x1="1229.02" y1="213.00" x2="1229.02" y2="257.00" stroke="#1f2937" stroke-width="2.00"/>
+<text x="1234.02" y="211.00" font-size="8.50" fill="#1f2937">median 60.9%</text>
+<text x="1035.00" y="428.50" font-size="9.50" fill="#1f2937" text-anchor="end">Simulated router (11)</text>
+<circle cx="1145.33" cy="418.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1154.65" cy="421.50" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1212.76" cy="425.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1224.73" cy="428.50" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1245.63" cy="432.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1262.33" cy="418.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1264.40" cy="421.50" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1271.16" cy="425.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1272.55" cy="428.50" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1275.76" cy="432.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<circle cx="1299.76" cy="418.00" r="4.60" fill="#d97706" stroke="#ffffff" stroke-width="0.80" opacity="0.80"/>
+<line x1="1262.33" y1="403.00" x2="1262.33" y2="447.00" stroke="#1f2937" stroke-width="2.00"/>
+<text x="1267.33" y="401.00" font-size="8.50" fill="#1f2937">median 71.8%</text>
+<text x="28.00" y="576.00" font-size="10.00" fill="#6b7280">Panel C shows the 25 sessions with events (14 lathe, 11 router); the 57 sessions without events have 0% active samples and are not plotted. Each dot is one session.</text>
+<text x="28.00" y="592.00" font-size="10.00" fill="#6b7280">All values describe this simulated dataset only (seed 42). Raw sensor scales and units are not documented; see Figure 1 and the report for value ranges.</text>
+</g>
+</svg>

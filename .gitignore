@@ -5,8 +5,10 @@ venv/
 .env
 data/raw/*
 data/processed/*
+data/analysis/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/analysis/.gitkeep
 .DS_Store
 Thumbs.db
 

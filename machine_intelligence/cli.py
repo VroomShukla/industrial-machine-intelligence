@@ -6,6 +6,8 @@ import argparse
 import sys
 from pathlib import Path
 
+from .analysis import run_analysis
+from .behavior import BehaviorError
 from .ingestion import IngestionError, ingest_csv
 from .pipeline import run_pipeline
 from .schema import EXPECTED_COLUMNS
@@ -14,6 +16,8 @@ from .validation import Issue, ValidationReport, validate_dataset
 
 DEFAULT_INPUT = Path("data/raw/event_simulated_seed42.csv")
 DEFAULT_OUTPUT_DIR = Path("data/processed")
+DEFAULT_ANALYSIS_DIR = Path("data/analysis")
+DEFAULT_FIGURES_DIR = Path("reports/figures")
 
 
 def _print_issue_groups(report: ValidationReport) -> None:
@@ -110,10 +114,39 @@ def _cmd_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_analyze(args: argparse.Namespace) -> int:
+    try:
+        result = run_analysis(args.processed_dir, args.output_dir, args.figures_dir)
+    except BehaviorError as exc:
+        print(f"ANALYSIS ERROR: {exc}", file=sys.stderr)
+        return 1
+    dataset = result.summary["dataset"]
+    events = result.summary["event_summary"]
+    unusual = result.summary["unusual_records"]
+    by_flag: dict[str, int] = {}
+    for record in unusual:  # type: ignore[union-attr]
+        by_flag[record["flag"]] = by_flag.get(record["flag"], 0) + 1
+    print("RESULT: ANALYSIS COMPLETE — Phase 2 outputs written.")
+    print(f"Processed input: {Path(args.processed_dir).as_posix()}")
+    print(f"Rows: {dataset['row_count']}; active rows: {dataset['active_row_count']} "
+          f"({float(dataset['active_percentage']):.6f}%)")
+    print(f"Machines: {dataset['machine_count']}; sessions: {dataset['session_count']}; "
+          f"events: {dataset['event_count']}; overlap pairs: {events['overlap_pair_count']}; "
+          f"double-event rows: {events['double_event_rows']}")
+    print(f"Regime-change runs: {len(result.summary['regime_runs'])}; "
+          f"unusual records kept: {len(unusual)} ({by_flag})")
+    print(f"Analysis summary: {result.outputs['summary']}")
+    for name, path in result.outputs["csv"].items():  # type: ignore[union-attr]
+        print(f"CSV ({name}): {path}")
+    for path in result.outputs["figures"]:  # type: ignore[union-attr]
+        print(f"Figure: {path}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m machine_intelligence",
-        description="Phase 1 data foundation pipeline for simulated CNC machine data (read-only on raw input).",
+        description="Machine data pipeline (Phase 1) and behavior analysis (Phase 2) for simulated CNC machine data. Read-only on raw input.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -126,6 +159,17 @@ def build_parser() -> argparse.ArgumentParser:
     run_parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="Raw CSV path.")
     run_parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR, help="Directory for processed outputs.")
     run_parser.set_defaults(func=_cmd_run)
+
+    analyze_parser = subparsers.add_parser(
+        "analyze", help="Analyze processed outputs (Phase 2 machine behavior). Reads only processed data."
+    )
+    analyze_parser.add_argument("--processed-dir", type=Path, default=DEFAULT_OUTPUT_DIR,
+                                help="Directory with Phase 1 processed outputs.")
+    analyze_parser.add_argument("--output-dir", type=Path, default=DEFAULT_ANALYSIS_DIR,
+                                help="Directory for Phase 2 JSON/CSV outputs.")
+    analyze_parser.add_argument("--figures-dir", type=Path, default=DEFAULT_FIGURES_DIR,
+                                help="Directory for Phase 2 SVG figures.")
+    analyze_parser.set_defaults(func=_cmd_analyze)
     return parser
 
 

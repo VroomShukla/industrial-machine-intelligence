@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="730" viewBox="0 0 1400 730" role="img">
+<title>Figure 4. Sensor value ranges by state and machine (median, IQR, p05-p95)</title>
+<desc>Quantile ranges of each sensor for normal rows, normal_regime_change rows, and active rows on each simulated machine.</desc>
+<rect x="0" y="0" width="1400" height="730" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Figure 4. Sensor value ranges by state and machine (median, IQR, p05-p95)</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Thin line = p05 to p95; thick line = p25 to p75 (IQR); dot = median. Normal = grey, regime change = teal, active = machine colour.</text>
+<line x1="28.00" y1="72.00" x2="56.00" y2="72.00" stroke="#64748b" stroke-width="1.50"/>
+<line x1="38.00" y1="72.00" x2="46.00" y2="72.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="42.00" cy="72.00" r="3.50" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<text x="64.00" y="76.00" font-size="10.00" fill="#1f2937">normal (condition_label = normal)</text>
+<line x1="330.00" y1="72.00" x2="358.00" y2="72.00" stroke="#0d9488" stroke-width="1.50"/>
+<line x1="340.00" y1="72.00" x2="348.00" y2="72.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="344.00" cy="72.00" r="3.50" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<text x="366.00" y="76.00" font-size="10.00" fill="#1f2937">normal_regime_change (not active)</text>
+<line x1="620.00" y1="72.00" x2="648.00" y2="72.00" stroke="#1f2937" stroke-width="1.50"/>
+<line x1="630.00" y1="72.00" x2="638.00" y2="72.00" stroke="#1f2937" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="634.00" cy="72.00" r="3.50" fill="#ffffff" stroke="#1f2937" stroke-width="2.00"/>
+<text x="656.00" y="76.00" font-size="10.00" fill="#1f2937">active (active_event_count &gt; 0), in the machine colour</text>
+<text x="24.00" y="252.00" font-size="11.00" fill="#2563eb" text-anchor="middle" font-weight="bold" transform="rotate(-90.00 24.00 252.00)">Simulated lathe</text>
+<text x="230.00" y="118.00" font-size="11.00" fill="#1f2937" text-anchor="middle" font-weight="bold">spindle_speed</text>
+<line x1="200.19" y1="132.00" x2="200.19" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="200.19" y1="372.00" x2="200.19" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="200.19" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">1000</text>
+<line x1="291.40" y1="132.00" x2="291.40" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="291.40" y1="372.00" x2="291.40" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="291.40" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">2000</text>
+<line x1="112.00" y1="372.00" x2="348.00" y2="372.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="104.00" y="175.50" font-size="9.00" fill="#1f2937" text-anchor="end">normal</text>
+<line x1="140.15" y1="172.00" x2="311.12" y2="172.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="173.18" y1="172.00" x2="259.29" y2="172.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="214.95" cy="172.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<text x="104.00" y="255.50" font-size="9.00" fill="#1f2937" text-anchor="end">regime change</text>
+<line x1="131.67" y1="252.00" x2="328.33" y2="252.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="228.41" y1="252.00" x2="292.32" y2="252.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="267.07" cy="252.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<text x="104.00" y="335.50" font-size="9.00" fill="#1f2937" text-anchor="end">active</text>
+<line x1="147.09" y1="332.00" x2="306.01" y2="332.00" stroke="#2563eb" stroke-width="1.40" opacity="0.85"/>
+<line x1="184.54" y1="332.00" x2="268.51" y2="332.00" stroke="#2563eb" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="217.21" cy="332.00" r="3.60" fill="#ffffff" stroke="#2563eb" stroke-width="2.00"/>
+<text x="346.00" y="143.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,187 / 360 / 2,453</text>
+<text x="486.00" y="118.00" font-size="11.00" fill="#1f2937" text-anchor="middle" font-weight="bold">vibration</text>
+<line x1="458.27" y1="132.00" x2="458.27" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="458.27" y1="372.00" x2="458.27" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="458.27" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="565.76" y1="132.00" x2="565.76" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="565.76" y1="372.00" x2="565.76" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="565.76" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">4</text>
+<line x1="368.00" y1="372.00" x2="604.00" y2="372.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="387.67" y1="172.00" x2="469.47" y2="172.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="411.51" y1="172.00" x2="445.46" y2="172.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="428.82" cy="172.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="406.93" y1="252.00" x2="480.94" y2="252.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="429.74" y1="252.00" x2="458.60" y2="252.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="443.32" cy="252.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="410.35" y1="332.00" x2="584.33" y2="332.00" stroke="#2563eb" stroke-width="1.40" opacity="0.85"/>
+<line x1="434.35" y1="332.00" x2="486.08" y2="332.00" stroke="#2563eb" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="456.98" cy="332.00" r="3.60" fill="#ffffff" stroke="#2563eb" stroke-width="2.00"/>
+<text x="602.00" y="143.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,187 / 360 / 2,453</text>
+<text x="742.00" y="118.00" font-size="11.00" fill="#1f2937" text-anchor="middle" font-weight="bold">temperature</text>
+<line x1="776.38" y1="132.00" x2="776.38" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="776.38" y1="372.00" x2="776.38" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="776.38" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">40.00</text>
+<line x1="624.00" y1="372.00" x2="860.00" y2="372.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="659.33" y1="172.00" x2="833.59" y2="172.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="705.02" y1="172.00" x2="773.94" y2="172.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="738.20" cy="172.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="708.76" y1="252.00" x2="826.75" y2="252.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="721.72" y1="252.00" x2="771.23" y2="252.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="737.70" cy="252.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="643.67" y1="332.00" x2="840.33" y2="332.00" stroke="#2563eb" stroke-width="1.40" opacity="0.85"/>
+<line x1="712.32" y1="332.00" x2="798.04" y2="332.00" stroke="#2563eb" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="754.49" cy="332.00" r="3.60" fill="#ffffff" stroke="#2563eb" stroke-width="2.00"/>
+<text x="858.00" y="143.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,187 / 360 / 2,453</text>
+<text x="998.00" y="118.00" font-size="11.00" fill="#1f2937" text-anchor="middle" font-weight="bold">current</text>
+<line x1="897.10" y1="132.00" x2="897.10" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="897.10" y1="372.00" x2="897.10" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="897.10" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">5</text>
+<line x1="1021.05" y1="132.00" x2="1021.05" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1021.05" y1="372.00" x2="1021.05" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1021.05" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">10</text>
+<line x1="880.00" y1="372.00" x2="1116.00" y2="372.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="914.71" y1="172.00" x2="1060.10" y2="172.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="951.79" y1="172.00" x2="1019.20" y2="172.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="978.77" cy="172.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="899.67" y1="252.00" x2="1062.50" y2="252.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="974.10" y1="252.00" x2="1037.50" y2="252.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1005.12" cy="252.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="961.65" y1="332.00" x2="1096.33" y2="332.00" stroke="#2563eb" stroke-width="1.40" opacity="0.85"/>
+<line x1="990.46" y1="332.00" x2="1050.99" y2="332.00" stroke="#2563eb" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1015.28" cy="332.00" r="3.60" fill="#ffffff" stroke="#2563eb" stroke-width="2.00"/>
+<text x="1114.00" y="143.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,187 / 360 / 2,453</text>
+<text x="1254.00" y="118.00" font-size="11.00" fill="#1f2937" text-anchor="middle" font-weight="bold">operating_load</text>
+<line x1="1143.15" y1="132.00" x2="1143.15" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1143.15" y1="372.00" x2="1143.15" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1143.15" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">0.0</text>
+<line x1="1250.38" y1="132.00" x2="1250.38" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1250.38" y1="372.00" x2="1250.38" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1250.38" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">0.5</text>
+<line x1="1357.62" y1="132.00" x2="1357.62" y2="372.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1357.62" y1="372.00" x2="1357.62" y2="376.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1357.62" y="387.00" font-size="8.00" fill="#6b7280" text-anchor="middle">1.0</text>
+<line x1="1136.00" y1="372.00" x2="1372.00" y2="372.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="1195.02" y1="172.00" x2="1339.32" y2="172.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="1234.74" y1="172.00" x2="1306.23" y2="172.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1273.41" cy="172.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="1155.67" y1="252.00" x2="1352.33" y2="252.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="1226.20" y1="252.00" x2="1326.26" y2="252.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1276.95" cy="252.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="1217.48" y1="332.00" x2="1349.64" y2="332.00" stroke="#2563eb" stroke-width="1.40" opacity="0.85"/>
+<line x1="1252.06" y1="332.00" x2="1309.43" y2="332.00" stroke="#2563eb" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1273.44" cy="332.00" r="3.60" fill="#ffffff" stroke="#2563eb" stroke-width="2.00"/>
+<text x="1370.00" y="143.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,187 / 360 / 2,453</text>
+<text x="24.00" y="536.00" font-size="11.00" fill="#d97706" text-anchor="middle" font-weight="bold" transform="rotate(-90.00 24.00 536.00)">Simulated router</text>
+<line x1="115.00" y1="416.00" x2="115.00" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="115.00" y1="656.00" x2="115.00" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="115.00" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">5000</text>
+<line x1="196.94" y1="416.00" x2="196.94" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="196.94" y1="656.00" x2="196.94" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="196.94" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">10000</text>
+<line x1="278.89" y1="416.00" x2="278.89" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="278.89" y1="656.00" x2="278.89" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="278.89" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">15000</text>
+<line x1="112.00" y1="656.00" x2="348.00" y2="656.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="104.00" y="459.50" font-size="9.00" fill="#1f2937" text-anchor="end">normal</text>
+<line x1="134.58" y1="456.00" x2="327.03" y2="456.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="191.24" y1="456.00" x2="273.12" y2="456.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="231.15" cy="456.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<text x="104.00" y="539.50" font-size="9.00" fill="#1f2937" text-anchor="end">regime change</text>
+<line x1="131.67" y1="536.00" x2="328.33" y2="536.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="198.91" y1="536.00" x2="310.23" y2="536.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="247.76" cy="536.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<text x="104.00" y="619.50" font-size="9.00" fill="#1f2937" text-anchor="end">active</text>
+<line x1="132.23" y1="616.00" x2="327.55" y2="616.00" stroke="#d97706" stroke-width="1.40" opacity="0.85"/>
+<line x1="181.24" y1="616.00" x2="271.23" y2="616.00" stroke="#d97706" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="244.17" cy="616.00" r="3.60" fill="#ffffff" stroke="#d97706" stroke-width="2.00"/>
+<text x="346.00" y="427.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,751 / 360 / 1,889</text>
+<line x1="464.26" y1="416.00" x2="464.26" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="464.26" y1="656.00" x2="464.26" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="464.26" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">2</text>
+<line x1="589.74" y1="416.00" x2="589.74" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="589.74" y1="656.00" x2="589.74" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="589.74" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">4</text>
+<line x1="368.00" y1="656.00" x2="604.00" y2="656.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="408.89" y1="456.00" x2="533.17" y2="456.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="445.41" y1="456.00" x2="498.45" y2="456.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="472.20" cy="456.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="387.67" y1="536.00" x2="528.51" y2="536.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="439.31" y1="536.00" x2="499.50" y2="536.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="468.16" cy="536.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="434.35" y1="616.00" x2="584.33" y2="616.00" stroke="#d97706" stroke-width="1.40" opacity="0.85"/>
+<line x1="482.76" y1="616.00" x2="544.31" y2="616.00" stroke="#d97706" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="516.72" cy="616.00" r="3.60" fill="#ffffff" stroke="#d97706" stroke-width="2.00"/>
+<text x="602.00" y="427.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,751 / 360 / 1,889</text>
+<line x1="727.50" y1="416.00" x2="727.50" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="727.50" y1="656.00" x2="727.50" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="727.50" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">40</text>
+<line x1="844.09" y1="416.00" x2="844.09" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="844.09" y1="656.00" x2="844.09" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="844.09" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">60</text>
+<line x1="624.00" y1="656.00" x2="860.00" y2="656.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="643.67" y1="456.00" x2="773.46" y2="456.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="683.63" y1="456.00" x2="735.50" y2="456.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="710.09" cy="456.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="657.28" y1="536.00" x2="764.73" y2="536.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="713.31" y1="536.00" x2="750.01" y2="536.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="727.21" cy="536.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="659.99" y1="616.00" x2="840.33" y2="616.00" stroke="#d97706" stroke-width="1.40" opacity="0.85"/>
+<line x1="685.03" y1="616.00" x2="758.94" y2="616.00" stroke="#d97706" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="721.10" cy="616.00" r="3.60" fill="#ffffff" stroke="#d97706" stroke-width="2.00"/>
+<text x="858.00" y="427.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,751 / 360 / 1,889</text>
+<line x1="1024.97" y1="416.00" x2="1024.97" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1024.97" y1="656.00" x2="1024.97" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1024.97" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">10.00</text>
+<line x1="880.00" y1="656.00" x2="1116.00" y2="656.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="899.67" y1="456.00" x2="1056.06" y2="456.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="944.56" y1="456.00" x2="1007.46" y2="456.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="979.24" cy="456.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="906.86" y1="536.00" x2="1089.11" y2="536.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="932.05" y1="536.00" x2="1023.25" y2="536.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="976.38" cy="536.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="902.57" y1="616.00" x2="1096.33" y2="616.00" stroke="#d97706" stroke-width="1.40" opacity="0.85"/>
+<line x1="954.76" y1="616.00" x2="1041.58" y2="616.00" stroke="#d97706" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="984.33" cy="616.00" r="3.60" fill="#ffffff" stroke="#d97706" stroke-width="2.00"/>
+<text x="1114.00" y="427.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,751 / 360 / 1,889</text>
+<line x1="1218.30" y1="416.00" x2="1218.30" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1218.30" y1="656.00" x2="1218.30" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1218.30" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">0.5</text>
+<line x1="1351.59" y1="416.00" x2="1351.59" y2="656.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<line x1="1351.59" y1="656.00" x2="1351.59" y2="660.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="1351.59" y="671.00" font-size="8.00" fill="#6b7280" text-anchor="middle">1.0</text>
+<line x1="1136.00" y1="656.00" x2="1372.00" y2="656.00" stroke="#9ca3af" stroke-width="1.00"/>
+<line x1="1155.67" y1="456.00" x2="1343.38" y2="456.00" stroke="#64748b" stroke-width="1.40" opacity="0.85"/>
+<line x1="1198.24" y1="456.00" x2="1297.86" y2="456.00" stroke="#64748b" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1241.42" cy="456.00" r="3.60" fill="#ffffff" stroke="#64748b" stroke-width="2.00"/>
+<line x1="1160.64" y1="536.00" x2="1352.33" y2="536.00" stroke="#0d9488" stroke-width="1.40" opacity="0.85"/>
+<line x1="1190.65" y1="536.00" x2="1278.74" y2="536.00" stroke="#0d9488" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1231.22" cy="536.00" r="3.60" fill="#ffffff" stroke="#0d9488" stroke-width="2.00"/>
+<line x1="1174.20" y1="616.00" x2="1292.00" y2="616.00" stroke="#d97706" stroke-width="1.40" opacity="0.85"/>
+<line x1="1199.10" y1="616.00" x2="1255.23" y2="616.00" stroke="#d97706" stroke-width="6.00" stroke-linecap="round"/>
+<circle cx="1223.26" cy="616.00" r="3.60" fill="#ffffff" stroke="#d97706" stroke-width="2.00"/>
+<text x="1370.00" y="427.00" font-size="8.00" fill="#6b7280" text-anchor="end">n 9,751 / 360 / 1,889</text>
+<text x="28.00" y="684.00" font-size="10.00" fill="#6b7280">n values are normal / normal_regime_change / active samples. Axis ranges differ by panel and are clipped to the p05-p95 span across the three groups.</text>
+<text x="28.00" y="700.00" font-size="10.00" fill="#6b7280">Normal and regime-change rows are inactive (active_event_count = 0). Units and valid ranges are undocumented. Data is simulated (seed 42).</text>
+</g>
+</svg>

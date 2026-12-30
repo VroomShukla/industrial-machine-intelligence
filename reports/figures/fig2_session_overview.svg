@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="770" viewBox="0 0 1400 770" role="img">
+<title>Figure 2. Session sizes and active samples by simulated machine</title>
+<desc>Bars per session show total 1 Hz samples and active samples for each simulated machine. Data is simulated.</desc>
+<rect x="0" y="0" width="1400" height="770" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Figure 2. Session sizes and active samples by simulated machine</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Each bar is one 1 Hz session, ordered by session_id on a separate categorical axis per machine. Sessions are never joined across gaps.</text>
+<rect x="28.00" y="66.00" width="12.00" height="12.00" fill="#e5e7eb" rx="2.00"/>
+<text x="46.00" y="76.00" font-size="10.50" fill="#1f2937">All samples in the session (sample_count)</text>
+<rect x="300.00" y="66.00" width="12.00" height="12.00" fill="#1f2937" rx="2.00" opacity="0.65"/>
+<text x="318.00" y="76.00" font-size="10.50" fill="#1f2937">Active samples (active_event_count &gt; 0), in the machine colour</text>
+<rect x="74.00" y="106.00" width="11.00" height="11.00" fill="#2563eb" rx="2.00"/>
+<text x="91.00" y="116.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated lathe (SIM-LATHE-001) — 39 sessions, 14 with events</text>
+<line x1="74.00" y1="366.00" x2="1372.00" y2="366.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="369.00" font-size="8.50" fill="#6b7280" text-anchor="end">0</text>
+<line x1="74.00" y1="262.83" x2="1372.00" y2="262.83" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="265.83" font-size="8.50" fill="#6b7280" text-anchor="end">200</text>
+<line x1="74.00" y1="159.65" x2="1372.00" y2="159.65" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="162.65" font-size="8.50" fill="#6b7280" text-anchor="end">400</text>
+<line x1="74.00" y1="132.00" x2="74.00" y2="366.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="22.00" y="249.00" font-size="10.00" fill="#6b7280" text-anchor="middle" transform="rotate(-90.00 22.00 249.00)">Samples per session (1 Hz)</text>
+<g><title>Session SIM-LATHE-001:0: 299 samples, 234 active (78.3%), 2 events</title><rect x="78.64" y="211.75" width="24.00" height="154.25" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="78.64" y="245.29" width="24.00" height="120.71" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="90.64" y="207.75" font-size="8.00" fill="#1f2937" text-anchor="middle">78%</text>
+<text x="90.64" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">0</text>
+<g><title>Session SIM-LATHE-001:1: 400 samples, 0 active (0.0%), 0 events</title><rect x="111.92" y="159.65" width="24.00" height="206.35" fill="#e5e7eb" rx="1.50"/></g>
+<text x="123.92" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">1</text>
+<g><title>Session SIM-LATHE-001:2: 320 samples, 0 active (0.0%), 0 events</title><rect x="145.21" y="200.92" width="24.00" height="165.08" fill="#e5e7eb" rx="1.50"/></g>
+<text x="157.21" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">2</text>
+<g><title>Session SIM-LATHE-001:3: 399 samples, 229 active (57.4%), 1 events</title><rect x="178.49" y="160.17" width="24.00" height="205.83" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="178.49" y="247.87" width="24.00" height="118.13" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="190.49" y="156.17" font-size="8.00" fill="#1f2937" text-anchor="middle">57%</text>
+<text x="190.49" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">3</text>
+<g><title>Session SIM-LATHE-001:4: 232 samples, 0 active (0.0%), 0 events</title><rect x="211.77" y="246.32" width="24.00" height="119.68" fill="#e5e7eb" rx="1.50"/></g>
+<text x="223.77" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">4</text>
+<g><title>Session SIM-LATHE-001:5: 391 samples, 103 active (26.3%), 1 events</title><rect x="245.05" y="164.29" width="24.00" height="201.71" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="245.05" y="312.87" width="24.00" height="53.13" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="257.05" y="160.29" font-size="8.00" fill="#1f2937" text-anchor="middle">26%</text>
+<text x="257.05" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">5</text>
+<g><title>Session SIM-LATHE-001:6: 262 samples, 96 active (36.6%), 1 events</title><rect x="278.33" y="230.84" width="24.00" height="135.16" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="278.33" y="316.48" width="24.00" height="49.52" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="290.33" y="226.84" font-size="8.00" fill="#1f2937" text-anchor="middle">37%</text>
+<text x="290.33" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">6</text>
+<g><title>Session SIM-LATHE-001:7: 254 samples, 0 active (0.0%), 0 events</title><rect x="311.62" y="234.97" width="24.00" height="131.03" fill="#e5e7eb" rx="1.50"/></g>
+<text x="323.62" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">7</text>
+<g><title>Session SIM-LATHE-001:8: 313 samples, 220 active (70.3%), 2 events</title><rect x="344.90" y="204.53" width="24.00" height="161.47" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="344.90" y="252.51" width="24.00" height="113.49" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="356.90" y="200.53" font-size="8.00" fill="#1f2937" text-anchor="middle">70%</text>
+<text x="356.90" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">8</text>
+<g><title>Session SIM-LATHE-001:9: 410 samples, 0 active (0.0%), 0 events</title><rect x="378.18" y="154.49" width="24.00" height="211.51" fill="#e5e7eb" rx="1.50"/></g>
+<text x="390.18" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">9</text>
+<g><title>Session SIM-LATHE-001:10: 394 samples, 131 active (33.2%), 1 events</title><rect x="411.46" y="162.75" width="24.00" height="203.25" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="411.46" y="298.42" width="24.00" height="67.58" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="423.46" y="158.75" font-size="8.00" fill="#1f2937" text-anchor="middle">33%</text>
+<text x="423.46" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">10</text>
+<g><title>Session SIM-LATHE-001:11: 222 samples, 0 active (0.0%), 0 events</title><rect x="444.74" y="251.48" width="24.00" height="114.52" fill="#e5e7eb" rx="1.50"/></g>
+<text x="456.74" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">11</text>
+<g><title>Session SIM-LATHE-001:12: 404 samples, 0 active (0.0%), 0 events</title><rect x="478.03" y="157.59" width="24.00" height="208.41" fill="#e5e7eb" rx="1.50"/></g>
+<text x="490.03" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">12</text>
+<g><title>Session SIM-LATHE-001:13: 420 samples, 0 active (0.0%), 0 events</title><rect x="511.31" y="149.33" width="24.00" height="216.67" fill="#e5e7eb" rx="1.50"/></g>
+<text x="523.31" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">13</text>
+<g><title>Session SIM-LATHE-001:14: 325 samples, 0 active (0.0%), 0 events</title><rect x="544.59" y="198.34" width="24.00" height="167.66" fill="#e5e7eb" rx="1.50"/></g>
+<text x="556.59" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">14</text>
+<g><title>Session SIM-LATHE-001:15: 361 samples, 232 active (64.3%), 2 events</title><rect x="577.87" y="179.77" width="24.00" height="186.23" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="577.87" y="246.32" width="24.00" height="119.68" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="589.87" y="175.77" font-size="8.00" fill="#1f2937" text-anchor="middle">64%</text>
+<text x="589.87" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">15</text>
+<g><title>Session SIM-LATHE-001:16: 378 samples, 98 active (25.9%), 1 events</title><rect x="611.15" y="171.00" width="24.00" height="195.00" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="611.15" y="315.44" width="24.00" height="50.56" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="623.15" y="167.00" font-size="8.00" fill="#1f2937" text-anchor="middle">26%</text>
+<text x="623.15" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">16</text>
+<g><title>Session SIM-LATHE-001:17: 216 samples, 0 active (0.0%), 0 events</title><rect x="644.44" y="254.57" width="24.00" height="111.43" fill="#e5e7eb" rx="1.50"/></g>
+<text x="656.44" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">17</text>
+<g><title>Session SIM-LATHE-001:18: 182 samples, 133 active (73.1%), 1 events</title><rect x="677.72" y="272.11" width="24.00" height="93.89" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="677.72" y="297.39" width="24.00" height="68.61" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="689.72" y="268.11" font-size="8.00" fill="#1f2937" text-anchor="middle">73%</text>
+<text x="689.72" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">18</text>
+<g><title>Session SIM-LATHE-001:19: 272 samples, 0 active (0.0%), 0 events</title><rect x="711.00" y="225.68" width="24.00" height="140.32" fill="#e5e7eb" rx="1.50"/></g>
+<text x="723.00" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">19</text>
+<g><title>Session SIM-LATHE-001:20: 225 samples, 0 active (0.0%), 0 events</title><rect x="744.28" y="249.93" width="24.00" height="116.07" fill="#e5e7eb" rx="1.50"/></g>
+<text x="756.28" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">20</text>
+<g><title>Session SIM-LATHE-001:21: 319 samples, 222 active (69.6%), 2 events</title><rect x="777.56" y="201.44" width="24.00" height="164.56" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="777.56" y="251.48" width="24.00" height="114.52" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="789.56" y="197.44" font-size="8.00" fill="#1f2937" text-anchor="middle">70%</text>
+<text x="789.56" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">21</text>
+<g><title>Session SIM-LATHE-001:22: 225 samples, 0 active (0.0%), 0 events</title><rect x="810.85" y="249.93" width="24.00" height="116.07" fill="#e5e7eb" rx="1.50"/></g>
+<text x="822.85" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">22</text>
+<g><title>Session SIM-LATHE-001:23: 222 samples, 0 active (0.0%), 0 events</title><rect x="844.13" y="251.48" width="24.00" height="114.52" fill="#e5e7eb" rx="1.50"/></g>
+<text x="856.13" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">23</text>
+<g><title>Session SIM-LATHE-001:24: 362 samples, 208 active (57.5%), 2 events</title><rect x="877.41" y="179.25" width="24.00" height="186.75" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="877.41" y="258.70" width="24.00" height="107.30" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="889.41" y="175.25" font-size="8.00" fill="#1f2937" text-anchor="middle">57%</text>
+<text x="889.41" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">24</text>
+<g><title>Session SIM-LATHE-001:25: 240 samples, 209 active (87.1%), 1 events</title><rect x="910.69" y="242.19" width="24.00" height="123.81" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="910.69" y="258.18" width="24.00" height="107.82" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="922.69" y="238.19" font-size="8.00" fill="#1f2937" text-anchor="middle">87%</text>
+<text x="922.69" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">25</text>
+<g><title>Session SIM-LATHE-001:26: 404 samples, 0 active (0.0%), 0 events</title><rect x="943.97" y="157.59" width="24.00" height="208.41" fill="#e5e7eb" rx="1.50"/></g>
+<text x="955.97" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">26</text>
+<g><title>Session SIM-LATHE-001:27: 403 samples, 0 active (0.0%), 0 events</title><rect x="977.26" y="158.10" width="24.00" height="207.90" fill="#e5e7eb" rx="1.50"/></g>
+<text x="989.26" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">27</text>
+<g><title>Session SIM-LATHE-001:28: 227 samples, 0 active (0.0%), 0 events</title><rect x="1010.54" y="248.90" width="24.00" height="117.10" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1022.54" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">28</text>
+<g><title>Session SIM-LATHE-001:29: 288 samples, 0 active (0.0%), 0 events</title><rect x="1043.82" y="217.43" width="24.00" height="148.57" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1055.82" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">29</text>
+<g><title>Session SIM-LATHE-001:30: 349 samples, 179 active (51.3%), 1 events</title><rect x="1077.10" y="185.96" width="24.00" height="180.04" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="1077.10" y="273.66" width="24.00" height="92.34" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="1089.10" y="181.96" font-size="8.00" fill="#1f2937" text-anchor="middle">51%</text>
+<text x="1089.10" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">30</text>
+<g><title>Session SIM-LATHE-001:31: 199 samples, 159 active (79.9%), 1 events</title><rect x="1110.38" y="263.34" width="24.00" height="102.66" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="1110.38" y="283.98" width="24.00" height="82.02" fill="#2563eb" rx="1.50" opacity="0.90"/>
+<text x="1122.38" y="259.34" font-size="8.00" fill="#1f2937" text-anchor="middle">80%</text>
+<text x="1122.38" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">31</text>
+<g><title>Session SIM-LATHE-001:32: 244 samples, 0 active (0.0%), 0 events</title><rect x="1143.67" y="240.13" width="24.00" height="125.87" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1155.67" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">32</text>
+<g><title>Session SIM-LATHE-001:33: 403 samples, 0 active (0.0%), 0 events</title><rect x="1176.95" y="158.10" width="24.00" height="207.90" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1188.95" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">33</text>
+<g><title>Session SIM-LATHE-001:34: 350 samples, 0 active (0.0%), 0 events</title><rect x="1210.23" y="185.44" width="24.00" height="180.56" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1222.23" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">34</text>
+<g><title>Session SIM-LATHE-001:35: 183 samples, 0 active (0.0%), 0 events</title><rect x="1243.51" y="271.60" width="24.00" height="94.40" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1255.51" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">35</text>
+<g><title>Session SIM-LATHE-001:36: 310 samples, 0 active (0.0%), 0 events</title><rect x="1276.79" y="206.08" width="24.00" height="159.92" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1288.79" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">36</text>
+<g><title>Session SIM-LATHE-001:37: 359 samples, 0 active (0.0%), 0 events</title><rect x="1310.08" y="180.80" width="24.00" height="185.20" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1322.08" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">37</text>
+<g><title>Session SIM-LATHE-001:38: 234 samples, 0 active (0.0%), 0 events</title><rect x="1343.36" y="245.29" width="24.00" height="120.71" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1355.36" y="379.00" font-size="8.00" fill="#6b7280" text-anchor="middle">38</text>
+<line x1="74.00" y1="366.00" x2="1372.00" y2="366.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="723.00" y="395.00" font-size="10.00" fill="#6b7280" text-anchor="middle">session_id (restarts per machine)</text>
+<rect x="74.00" y="406.00" width="11.00" height="11.00" fill="#d97706" rx="2.00"/>
+<text x="91.00" y="416.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated router (SIM-ROUTER-001) — 43 sessions, 11 with events</text>
+<line x1="74.00" y1="666.00" x2="1372.00" y2="666.00" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="669.00" font-size="8.50" fill="#6b7280" text-anchor="end">0</text>
+<line x1="74.00" y1="561.33" x2="1372.00" y2="561.33" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="564.33" font-size="8.50" fill="#6b7280" text-anchor="end">200</text>
+<line x1="74.00" y1="456.66" x2="1372.00" y2="456.66" stroke="#e5e7eb" stroke-width="1.00"/>
+<text x="67.00" y="459.66" font-size="8.50" fill="#6b7280" text-anchor="end">400</text>
+<line x1="74.00" y1="432.00" x2="74.00" y2="666.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="22.00" y="549.00" font-size="10.00" fill="#6b7280" text-anchor="middle" transform="rotate(-90.00 22.00 549.00)">Samples per session (1 Hz)</text>
+<g><title>Session SIM-ROUTER-001:0: 198 samples, 0 active (0.0%), 0 events</title><rect x="77.09" y="562.38" width="24.00" height="103.62" fill="#e5e7eb" rx="1.50"/></g>
+<text x="89.09" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">0</text>
+<g><title>Session SIM-ROUTER-001:1: 292 samples, 0 active (0.0%), 0 events</title><rect x="107.28" y="513.18" width="24.00" height="152.82" fill="#e5e7eb" rx="1.50"/></g>
+<text x="119.28" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">1</text>
+<g><title>Session SIM-ROUTER-001:2: 223 samples, 0 active (0.0%), 0 events</title><rect x="137.47" y="549.29" width="24.00" height="116.71" fill="#e5e7eb" rx="1.50"/></g>
+<text x="149.47" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">2</text>
+<g><title>Session SIM-ROUTER-001:3: 191 samples, 0 active (0.0%), 0 events</title><rect x="167.65" y="566.04" width="24.00" height="99.96" fill="#e5e7eb" rx="1.50"/></g>
+<text x="179.65" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">3</text>
+<g><title>Session SIM-ROUTER-001:4: 338 samples, 0 active (0.0%), 0 events</title><rect x="197.84" y="489.11" width="24.00" height="176.89" fill="#e5e7eb" rx="1.50"/></g>
+<text x="209.84" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">4</text>
+<g><title>Session SIM-ROUTER-001:5: 323 samples, 0 active (0.0%), 0 events</title><rect x="228.02" y="496.96" width="24.00" height="169.04" fill="#e5e7eb" rx="1.50"/></g>
+<text x="240.02" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">5</text>
+<g><title>Session SIM-ROUTER-001:6: 274 samples, 206 active (75.2%), 2 events</title><rect x="258.21" y="522.60" width="24.00" height="143.40" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="258.21" y="558.19" width="24.00" height="107.81" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="270.21" y="518.60" font-size="8.00" fill="#1f2937" text-anchor="middle">75%</text>
+<text x="270.21" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">6</text>
+<g><title>Session SIM-ROUTER-001:7: 205 samples, 0 active (0.0%), 0 events</title><rect x="288.40" y="558.71" width="24.00" height="107.29" fill="#e5e7eb" rx="1.50"/></g>
+<text x="300.40" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">7</text>
+<g><title>Session SIM-ROUTER-001:8: 352 samples, 0 active (0.0%), 0 events</title><rect x="318.58" y="481.78" width="24.00" height="184.22" fill="#e5e7eb" rx="1.50"/></g>
+<text x="330.58" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">8</text>
+<g><title>Session SIM-ROUTER-001:9: 414 samples, 0 active (0.0%), 0 events</title><rect x="348.77" y="449.33" width="24.00" height="216.67" fill="#e5e7eb" rx="1.50"/></g>
+<text x="360.77" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">9</text>
+<g><title>Session SIM-ROUTER-001:10: 184 samples, 0 active (0.0%), 0 events</title><rect x="378.95" y="569.70" width="24.00" height="96.30" fill="#e5e7eb" rx="1.50"/></g>
+<text x="390.95" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">10</text>
+<g><title>Session SIM-ROUTER-001:11: 292 samples, 0 active (0.0%), 0 events</title><rect x="409.14" y="513.18" width="24.00" height="152.82" fill="#e5e7eb" rx="1.50"/></g>
+<text x="421.14" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">11</text>
+<g><title>Session SIM-ROUTER-001:12: 198 samples, 0 active (0.0%), 0 events</title><rect x="439.33" y="562.38" width="24.00" height="103.62" fill="#e5e7eb" rx="1.50"/></g>
+<text x="451.33" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">12</text>
+<g><title>Session SIM-ROUTER-001:13: 381 samples, 0 active (0.0%), 0 events</title><rect x="469.51" y="466.60" width="24.00" height="199.40" fill="#e5e7eb" rx="1.50"/></g>
+<text x="481.51" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">13</text>
+<g><title>Session SIM-ROUTER-001:14: 285 samples, 0 active (0.0%), 0 events</title><rect x="499.70" y="516.85" width="24.00" height="149.15" fill="#e5e7eb" rx="1.50"/></g>
+<text x="511.70" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">14</text>
+<g><title>Session SIM-ROUTER-001:15: 200 samples, 145 active (72.5%), 2 events</title><rect x="529.88" y="561.33" width="24.00" height="104.67" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="529.88" y="590.11" width="24.00" height="75.89" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="541.88" y="557.33" font-size="8.00" fill="#1f2937" text-anchor="middle">72%</text>
+<text x="541.88" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">15</text>
+<g><title>Session SIM-ROUTER-001:16: 184 samples, 0 active (0.0%), 0 events</title><rect x="560.07" y="569.70" width="24.00" height="96.30" fill="#e5e7eb" rx="1.50"/></g>
+<text x="572.07" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">16</text>
+<g><title>Session SIM-ROUTER-001:17: 330 samples, 237 active (71.8%), 1 events</title><rect x="590.26" y="493.29" width="24.00" height="172.71" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="590.26" y="541.97" width="24.00" height="124.03" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="602.26" y="489.29" font-size="8.00" fill="#1f2937" text-anchor="middle">72%</text>
+<text x="602.26" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">17</text>
+<g><title>Session SIM-ROUTER-001:18: 257 samples, 0 active (0.0%), 0 events</title><rect x="620.44" y="531.50" width="24.00" height="134.50" fill="#e5e7eb" rx="1.50"/></g>
+<text x="632.44" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">18</text>
+<g><title>Session SIM-ROUTER-001:19: 222 samples, 0 active (0.0%), 0 events</title><rect x="650.63" y="549.82" width="24.00" height="116.18" fill="#e5e7eb" rx="1.50"/></g>
+<text x="662.63" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">19</text>
+<g><title>Session SIM-ROUTER-001:20: 334 samples, 281 active (84.1%), 2 events</title><rect x="680.81" y="491.20" width="24.00" height="174.80" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="680.81" y="518.94" width="24.00" height="147.06" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="692.81" y="487.20" font-size="8.00" fill="#1f2937" text-anchor="middle">84%</text>
+<text x="692.81" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">20</text>
+<g><title>Session SIM-ROUTER-001:21: 294 samples, 195 active (66.3%), 2 events</title><rect x="711.00" y="512.14" width="24.00" height="153.86" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="711.00" y="563.95" width="24.00" height="102.05" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="723.00" y="508.14" font-size="8.00" fill="#1f2937" text-anchor="middle">66%</text>
+<text x="723.00" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">21</text>
+<g><title>Session SIM-ROUTER-001:22: 296 samples, 0 active (0.0%), 0 events</title><rect x="741.19" y="511.09" width="24.00" height="154.91" fill="#e5e7eb" rx="1.50"/></g>
+<text x="753.19" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">22</text>
+<g><title>Session SIM-ROUTER-001:23: 266 samples, 0 active (0.0%), 0 events</title><rect x="771.37" y="526.79" width="24.00" height="139.21" fill="#e5e7eb" rx="1.50"/></g>
+<text x="783.37" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">23</text>
+<g><title>Session SIM-ROUTER-001:24: 312 samples, 0 active (0.0%), 0 events</title><rect x="801.56" y="502.71" width="24.00" height="163.29" fill="#e5e7eb" rx="1.50"/></g>
+<text x="813.56" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">24</text>
+<g><title>Session SIM-ROUTER-001:25: 254 samples, 141 active (55.5%), 1 events</title><rect x="831.74" y="533.07" width="24.00" height="132.93" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="831.74" y="592.21" width="24.00" height="73.79" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="843.74" y="529.07" font-size="8.00" fill="#1f2937" text-anchor="middle">56%</text>
+<text x="843.74" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">25</text>
+<g><title>Session SIM-ROUTER-001:26: 272 samples, 99 active (36.4%), 1 events</title><rect x="861.93" y="523.65" width="24.00" height="142.35" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="861.93" y="614.19" width="24.00" height="51.81" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="873.93" y="519.65" font-size="8.00" fill="#1f2937" text-anchor="middle">36%</text>
+<text x="873.93" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">26</text>
+<g><title>Session SIM-ROUTER-001:27: 360 samples, 0 active (0.0%), 0 events</title><rect x="892.12" y="477.59" width="24.00" height="188.41" fill="#e5e7eb" rx="1.50"/></g>
+<text x="904.12" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">27</text>
+<g><title>Session SIM-ROUTER-001:28: 291 samples, 173 active (59.5%), 1 events</title><rect x="922.30" y="513.71" width="24.00" height="152.29" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="922.30" y="575.46" width="24.00" height="90.54" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="934.30" y="509.71" font-size="8.00" fill="#1f2937" text-anchor="middle">59%</text>
+<text x="934.30" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">28</text>
+<g><title>Session SIM-ROUTER-001:29: 182 samples, 136 active (74.7%), 1 events</title><rect x="952.49" y="570.75" width="24.00" height="95.25" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="952.49" y="594.82" width="24.00" height="71.18" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="964.49" y="566.75" font-size="8.00" fill="#1f2937" text-anchor="middle">75%</text>
+<text x="964.49" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">29</text>
+<g><title>Session SIM-ROUTER-001:30: 355 samples, 0 active (0.0%), 0 events</title><rect x="982.67" y="480.21" width="24.00" height="185.79" fill="#e5e7eb" rx="1.50"/></g>
+<text x="994.67" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">30</text>
+<g><title>Session SIM-ROUTER-001:31: 386 samples, 0 active (0.0%), 0 events</title><rect x="1012.86" y="463.99" width="24.00" height="202.01" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1024.86" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">31</text>
+<g><title>Session SIM-ROUTER-001:32: 310 samples, 0 active (0.0%), 0 events</title><rect x="1043.05" y="503.76" width="24.00" height="162.24" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1055.05" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">32</text>
+<g><title>Session SIM-ROUTER-001:33: 391 samples, 0 active (0.0%), 0 events</title><rect x="1073.23" y="461.37" width="24.00" height="204.63" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1085.23" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">33</text>
+<g><title>Session SIM-ROUTER-001:34: 253 samples, 0 active (0.0%), 0 events</title><rect x="1103.42" y="533.59" width="24.00" height="132.41" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1115.42" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">34</text>
+<g><title>Session SIM-ROUTER-001:35: 202 samples, 154 active (76.2%), 1 events</title><rect x="1133.60" y="560.28" width="24.00" height="105.72" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="1133.60" y="585.40" width="24.00" height="80.60" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="1145.60" y="556.28" font-size="8.00" fill="#1f2937" text-anchor="middle">76%</text>
+<text x="1145.60" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">35</text>
+<g><title>Session SIM-ROUTER-001:36: 366 samples, 122 active (33.3%), 1 events</title><rect x="1163.79" y="474.45" width="24.00" height="191.55" fill="#e5e7eb" rx="1.50"/></g>
+<rect x="1163.79" y="602.15" width="24.00" height="63.85" fill="#d97706" rx="1.50" opacity="0.90"/>
+<text x="1175.79" y="470.45" font-size="8.00" fill="#1f2937" text-anchor="middle">33%</text>
+<text x="1175.79" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">36</text>
+<g><title>Session SIM-ROUTER-001:37: 274 samples, 0 active (0.0%), 0 events</title><rect x="1193.98" y="522.60" width="24.00" height="143.40" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1205.98" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">37</text>
+<g><title>Session SIM-ROUTER-001:38: 319 samples, 0 active (0.0%), 0 events</title><rect x="1224.16" y="499.05" width="24.00" height="166.95" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1236.16" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">38</text>
+<g><title>Session SIM-ROUTER-001:39: 340 samples, 0 active (0.0%), 0 events</title><rect x="1254.35" y="488.06" width="24.00" height="177.94" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1266.35" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">39</text>
+<g><title>Session SIM-ROUTER-001:40: 269 samples, 0 active (0.0%), 0 events</title><rect x="1284.53" y="525.22" width="24.00" height="140.78" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1296.53" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">40</text>
+<g><title>Session SIM-ROUTER-001:41: 318 samples, 0 active (0.0%), 0 events</title><rect x="1314.72" y="499.57" width="24.00" height="166.43" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1326.72" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">41</text>
+<g><title>Session SIM-ROUTER-001:42: 13 samples, 0 active (0.0%), 0 events</title><rect x="1344.91" y="659.20" width="24.00" height="6.80" fill="#e5e7eb" rx="1.50"/></g>
+<text x="1356.91" y="679.00" font-size="8.00" fill="#6b7280" text-anchor="middle">42</text>
+<line x1="74.00" y1="666.00" x2="1372.00" y2="666.00" stroke="#9ca3af" stroke-width="1.00"/>
+<text x="723.00" y="695.00" font-size="10.00" fill="#6b7280" text-anchor="middle">session_id (restarts per machine)</text>
+<text x="28.00" y="724.00" font-size="10.00" fill="#6b7280">Labels show the active percentage for sessions that contain events. The 57 sessions without events have 0 active samples and no event. Session duration is sample_count - 1 seconds.</text>
+<text x="28.00" y="740.00" font-size="10.00" fill="#6b7280">The shortest session is router session 42 (13 samples = 12 s). Gaps between sessions are not drawn because no rows exist in them. Data is simulated (seed 42).</text>
+</g>
+</svg>
