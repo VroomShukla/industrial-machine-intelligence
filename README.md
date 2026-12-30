@@ -15,7 +15,7 @@ A read-only industrial machine monitoring and analysis platform.
 - Explore machine learning where justified by the data.
 
 ## Current Stage
-Phase 3 — Statistical Baselines (complete for the stated scope; Phase 4 not started)
+Phase 4 — Machine Learning (complete for the stated scope; Phase 3 remains unchanged as the reference)
 
 ## Safety
 This project is intended for read-only monitoring and analysis.
@@ -39,7 +39,7 @@ unusual values, and the lathe-vs-router comparison.
 - Figures: `reports/figures/` (six SVG files)
 - Numeric outputs (Git-ignored): `data/analysis/`
 
-Quick start from the repository root (Python 3.11+, standard library only):
+Quick start from the repository root (Python 3.11+, standard library only for Phases 1-3):
 
 ```bash
 python -m machine_intelligence validate
@@ -48,7 +48,7 @@ python -m machine_intelligence analyze
 python -m unittest discover -s tests -t . -v
 ```
 
-Generated data stays in the Git-ignored `data/processed/`, `data/analysis/`, and `data/baselines/` folders.
+Generated data stays in the Git-ignored `data/processed/`, `data/analysis/`, `data/baselines/`, and `data/ml/` folders.
 All results describe the simulated dataset only.
 
 ## Phase 3 — Statistical Baselines
@@ -62,3 +62,19 @@ Phase 3 evaluates transparent statistical baselines on the processed data: a sim
 ```bash
 python -m machine_intelligence baselines
 ```
+
+## Phase 4 — Machine Learning
+
+Phase 4 compares three unsupervised machine-learning anomaly detectors per simulated machine: PCA reconstruction, Isolation Forest, and kNN distance. Each uses one fixed 10-feature design: the five current sensor levels and five causal local robust deviations, all standardized with training-session median and scaled MAD. The models, features, split, thresholds, event definitions, and metrics are fitted or computed without synthetic labels; Phase 3 is recalculated in memory, remains unchanged, and serves as the fixed reference. The chronological split and the 5% training alarm budget are identical to Phase 3. Isolation Forest uses `-score_samples(X)` as its anomaly score so higher values always mean greater abnormality.
+
+Phase 4 needs optional packages (Phases 1-3 remain standard-library only):
+
+```bash
+python -m pip install -r requirements-phase4.txt
+python -m machine_intelligence.ml
+```
+
+- Methods, results, comparison with Phase 3, limitations, and reproducibility: `reports/phase4_machine_learning.md`
+- Figures: `reports/figures/phase4_comparison_metrics.svg`, `reports/figures/phase4_event_detection.svg`, and `reports/figures/phase4_threshold_sensitivity.svg`
+- Numeric outputs (Git-ignored): `data/ml/`
+- Optional dependency pins (tested with Python 3.14.10, NumPy 2.6.0, scikit-learn 1.10.0): `requirements-phase4.txt`

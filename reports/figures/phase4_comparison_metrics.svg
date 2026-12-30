@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="754" viewBox="0 0 1480 754" role="img">
+<title>Phase 4 Figure 1. Phase 3 baselines and Phase 4 ML metrics by simulated machine</title>
+<desc>Grid of row-level precision, recall, F1, false-positive rate, and event recall for three Phase 3 baselines and three Phase 4 ML methods on each simulated machine at the 5% training alarm budget.</desc>
+<rect x="0" y="0" width="1480" height="754" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Phase 4 Figure 1. Phase 3 baselines and Phase 4 ML metrics by simulated machine</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Primary operating point: 95th percentile of training scores (5% training alarm budget). Evaluation sessions only; bars use a 0-1 scale.</text>
+<rect x="316.00" y="88.00" width="10.00" height="10.00" fill="#2563eb" rx="2.00"/>
+<text x="331.00" y="98.00" font-size="10.50" fill="#1f2937" font-weight="bold">Precision</text>
+<rect x="545.20" y="88.00" width="10.00" height="10.00" fill="#0d9488" rx="2.00"/>
+<text x="560.20" y="98.00" font-size="10.50" fill="#1f2937" font-weight="bold">Recall</text>
+<rect x="774.40" y="88.00" width="10.00" height="10.00" fill="#7c3aed" rx="2.00"/>
+<text x="789.40" y="98.00" font-size="10.50" fill="#1f2937" font-weight="bold">F1</text>
+<rect x="1003.60" y="88.00" width="10.00" height="10.00" fill="#dc2626" rx="2.00"/>
+<text x="1018.60" y="98.00" font-size="10.50" fill="#1f2937" font-weight="bold">FPR</text>
+<rect x="1232.80" y="88.00" width="10.00" height="10.00" fill="#d97706" rx="2.00"/>
+<text x="1247.80" y="98.00" font-size="10.50" fill="#1f2937" font-weight="bold">Event recall</text>
+<text x="1452.00" y="126.00" font-size="9.00" fill="#6b7280" text-anchor="end">values are 0 to 1; lower FPR is better</text>
+<rect x="28.00" y="121.00" width="11.00" height="11.00" fill="#2563eb" rx="2.00"/>
+<text x="45.00" y="131.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated lathe (SIM-LATHE-001) — 5% training budget</text>
+<text x="306.00" y="178.00" font-size="10.50" fill="#1f2937" text-anchor="end">Global z-score — Phase 3</text>
+<g><title>SIM-LATHE-001 / global_zscore / Precision: 0.5714; flagged rows 294, TP 168, FP 126, events 2/7, FP episodes 3</title><rect x="316.00" y="156.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="170.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.571</text>
+<rect x="324.00" y="177.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="177.00" width="116.11" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / global_zscore / Recall: 0.1720; flagged rows 294, TP 168, FP 126, events 2/7, FP episodes 3</title><rect x="545.20" y="156.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="170.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.172</text>
+<rect x="553.20" y="177.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="177.00" width="34.94" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / global_zscore / F1: 0.2644; flagged rows 294, TP 168, FP 126, events 2/7, FP episodes 3</title><rect x="774.40" y="156.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="170.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.264</text>
+<rect x="782.40" y="177.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="177.00" width="53.72" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / global_zscore / FPR: 0.0260; flagged rows 294, TP 168, FP 126, events 2/7, FP episodes 3</title><rect x="1003.60" y="156.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="170.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.026</text>
+<rect x="1011.60" y="177.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="177.00" width="5.29" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / global_zscore / Event recall: 0.2857; flagged rows 294, TP 168, FP 126, events 2/7, FP episodes 3</title><rect x="1232.80" y="156.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="170.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.286</text>
+<rect x="1240.80" y="177.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="177.00" width="58.06" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="218.00" font-size="10.50" fill="#1f2937" text-anchor="end">Robust median/MAD — Phase 3</text>
+<g><title>SIM-LATHE-001 / robust_mad / Precision: 0.9070; flagged rows 172, TP 156, FP 16, events 1/7, FP episodes 13</title><rect x="316.00" y="196.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="210.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.907</text>
+<rect x="324.00" y="217.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="217.00" width="184.30" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / robust_mad / Recall: 0.1597; flagged rows 172, TP 156, FP 16, events 1/7, FP episodes 13</title><rect x="545.20" y="196.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="210.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.160</text>
+<rect x="553.20" y="217.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="217.00" width="32.45" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / robust_mad / F1: 0.2715; flagged rows 172, TP 156, FP 16, events 1/7, FP episodes 13</title><rect x="774.40" y="196.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="210.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.272</text>
+<rect x="782.40" y="217.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="217.00" width="55.18" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / robust_mad / FPR: 0.0033; flagged rows 172, TP 156, FP 16, events 1/7, FP episodes 13</title><rect x="1003.60" y="196.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="210.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.003</text>
+<rect x="1011.60" y="217.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="217.00" width="0.67" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / robust_mad / Event recall: 0.1429; flagged rows 172, TP 156, FP 16, events 1/7, FP episodes 13</title><rect x="1232.80" y="196.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="210.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.143</text>
+<rect x="1240.80" y="217.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="217.00" width="29.03" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="258.00" font-size="10.50" fill="#1f2937" text-anchor="end">Rolling robust — Phase 3</text>
+<g><title>SIM-LATHE-001 / rolling_robust / Precision: 0.2314; flagged rows 255, TP 59, FP 196, events 6/7, FP episodes 70</title><rect x="316.00" y="236.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="250.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.231</text>
+<rect x="324.00" y="257.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="257.00" width="47.01" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / rolling_robust / Recall: 0.0604; flagged rows 255, TP 59, FP 196, events 6/7, FP episodes 70</title><rect x="545.20" y="236.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="250.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.060</text>
+<rect x="553.20" y="257.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="257.00" width="12.27" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / rolling_robust / F1: 0.0958; flagged rows 255, TP 59, FP 196, events 6/7, FP episodes 70</title><rect x="774.40" y="236.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="250.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.096</text>
+<rect x="782.40" y="257.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="257.00" width="19.46" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / rolling_robust / FPR: 0.0405; flagged rows 255, TP 59, FP 196, events 6/7, FP episodes 70</title><rect x="1003.60" y="236.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="250.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.040</text>
+<rect x="1011.60" y="257.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="257.00" width="8.23" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / rolling_robust / Event recall: 0.8571; flagged rows 255, TP 59, FP 196, events 6/7, FP episodes 70</title><rect x="1232.80" y="236.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="250.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.857</text>
+<rect x="1240.80" y="257.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="257.00" width="174.17" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="298.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">PCA residual — ML</text>
+<g><title>SIM-LATHE-001 / pca_reconstruction / Precision: 0.8849; flagged rows 252, TP 223, FP 29, events 4/7, FP episodes 9</title><rect x="316.00" y="276.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="290.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.885</text>
+<rect x="324.00" y="297.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="297.00" width="179.82" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / pca_reconstruction / Recall: 0.2282; flagged rows 252, TP 223, FP 29, events 4/7, FP episodes 9</title><rect x="545.20" y="276.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="290.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.228</text>
+<rect x="553.20" y="297.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="297.00" width="46.38" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / pca_reconstruction / F1: 0.3629; flagged rows 252, TP 223, FP 29, events 4/7, FP episodes 9</title><rect x="774.40" y="276.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="290.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.363</text>
+<rect x="782.40" y="297.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="297.00" width="73.74" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / pca_reconstruction / FPR: 0.0060; flagged rows 252, TP 223, FP 29, events 4/7, FP episodes 9</title><rect x="1003.60" y="276.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="290.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.006</text>
+<rect x="1011.60" y="297.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="297.00" width="1.22" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / pca_reconstruction / Event recall: 0.5714; flagged rows 252, TP 223, FP 29, events 4/7, FP episodes 9</title><rect x="1232.80" y="276.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="290.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.571</text>
+<rect x="1240.80" y="297.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="297.00" width="116.11" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="338.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">Isolation Forest — ML</text>
+<g><title>SIM-LATHE-001 / isolation_forest / Precision: 0.3036; flagged rows 359, TP 109, FP 250, events 7/7, FP episodes 47</title><rect x="316.00" y="316.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="330.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.304</text>
+<rect x="324.00" y="337.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="337.00" width="61.70" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / isolation_forest / Recall: 0.1116; flagged rows 359, TP 109, FP 250, events 7/7, FP episodes 47</title><rect x="545.20" y="316.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="330.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.112</text>
+<rect x="553.20" y="337.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="337.00" width="22.67" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / isolation_forest / F1: 0.1632; flagged rows 359, TP 109, FP 250, events 7/7, FP episodes 47</title><rect x="774.40" y="316.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="330.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.163</text>
+<rect x="782.40" y="337.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="337.00" width="33.16" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / isolation_forest / FPR: 0.0516; flagged rows 359, TP 109, FP 250, events 7/7, FP episodes 47</title><rect x="1003.60" y="316.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="330.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.052</text>
+<rect x="1011.60" y="337.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="337.00" width="10.49" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / isolation_forest / Event recall: 1.0000; flagged rows 359, TP 109, FP 250, events 7/7, FP episodes 47</title><rect x="1232.80" y="316.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="330.00" font-size="9.50" fill="#1f2937" text-anchor="end">1.000</text>
+<rect x="1240.80" y="337.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="337.00" width="203.20" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="378.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">kNN distance — ML</text>
+<g><title>SIM-LATHE-001 / knn_distance / Precision: 0.4048; flagged rows 415, TP 168, FP 247, events 7/7, FP episodes 81</title><rect x="316.00" y="356.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="370.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.405</text>
+<rect x="324.00" y="377.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="377.00" width="82.26" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / knn_distance / Recall: 0.1720; flagged rows 415, TP 168, FP 247, events 7/7, FP episodes 81</title><rect x="545.20" y="356.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="370.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.172</text>
+<rect x="553.20" y="377.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="377.00" width="34.94" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / knn_distance / F1: 0.2414; flagged rows 415, TP 168, FP 247, events 7/7, FP episodes 81</title><rect x="774.40" y="356.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="370.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.241</text>
+<rect x="782.40" y="377.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="377.00" width="49.05" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / knn_distance / FPR: 0.0510; flagged rows 415, TP 168, FP 247, events 7/7, FP episodes 81</title><rect x="1003.60" y="356.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="370.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.051</text>
+<rect x="1011.60" y="377.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="377.00" width="10.37" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-LATHE-001 / knn_distance / Event recall: 1.0000; flagged rows 415, TP 168, FP 247, events 7/7, FP episodes 81</title><rect x="1232.80" y="356.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="370.00" font-size="9.50" fill="#1f2937" text-anchor="end">1.000</text>
+<rect x="1240.80" y="377.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="377.00" width="203.20" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<rect x="28.00" y="401.00" width="11.00" height="11.00" fill="#d97706" rx="2.00"/>
+<text x="45.00" y="411.00" font-size="12.00" fill="#1f2937" font-weight="bold">Simulated router (SIM-ROUTER-001) — 5% training budget</text>
+<text x="306.00" y="458.00" font-size="10.50" fill="#1f2937" text-anchor="end">Global z-score — Phase 3</text>
+<g><title>SIM-ROUTER-001 / global_zscore / Precision: 0.4323; flagged rows 1233, TP 533, FP 700, events 7/8, FP episodes 35</title><rect x="316.00" y="436.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="450.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.432</text>
+<rect x="324.00" y="457.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="457.00" width="87.84" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / global_zscore / Recall: 0.5225; flagged rows 1233, TP 533, FP 700, events 7/8, FP episodes 35</title><rect x="545.20" y="436.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="450.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.523</text>
+<rect x="553.20" y="457.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="457.00" width="106.18" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / global_zscore / F1: 0.4731; flagged rows 1233, TP 533, FP 700, events 7/8, FP episodes 35</title><rect x="774.40" y="436.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="450.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.473</text>
+<rect x="782.40" y="457.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="457.00" width="96.14" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / global_zscore / FPR: 0.1320; flagged rows 1233, TP 533, FP 700, events 7/8, FP episodes 35</title><rect x="1003.60" y="436.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="450.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.132</text>
+<rect x="1011.60" y="457.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="457.00" width="26.82" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / global_zscore / Event recall: 0.8750; flagged rows 1233, TP 533, FP 700, events 7/8, FP episodes 35</title><rect x="1232.80" y="436.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="450.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="457.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="457.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="498.00" font-size="10.50" fill="#1f2937" text-anchor="end">Robust median/MAD — Phase 3</text>
+<g><title>SIM-ROUTER-001 / robust_mad / Precision: 0.4551; flagged rows 1114, TP 507, FP 607, events 7/8, FP episodes 35</title><rect x="316.00" y="476.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="490.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.455</text>
+<rect x="324.00" y="497.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="497.00" width="92.48" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / robust_mad / Recall: 0.4971; flagged rows 1114, TP 507, FP 607, events 7/8, FP episodes 35</title><rect x="545.20" y="476.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="490.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.497</text>
+<rect x="553.20" y="497.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="497.00" width="101.00" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / robust_mad / F1: 0.4752; flagged rows 1114, TP 507, FP 607, events 7/8, FP episodes 35</title><rect x="774.40" y="476.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="490.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.475</text>
+<rect x="782.40" y="497.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="497.00" width="96.55" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / robust_mad / FPR: 0.1145; flagged rows 1114, TP 507, FP 607, events 7/8, FP episodes 35</title><rect x="1003.60" y="476.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="490.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.114</text>
+<rect x="1011.60" y="497.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="497.00" width="23.26" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / robust_mad / Event recall: 0.8750; flagged rows 1114, TP 507, FP 607, events 7/8, FP episodes 35</title><rect x="1232.80" y="476.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="490.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="497.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="497.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="538.00" font-size="10.50" fill="#1f2937" text-anchor="end">Rolling robust — Phase 3</text>
+<g><title>SIM-ROUTER-001 / rolling_robust / Precision: 0.2329; flagged rows 219, TP 51, FP 168, events 7/8, FP episodes 45</title><rect x="316.00" y="516.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="530.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.233</text>
+<rect x="324.00" y="537.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="537.00" width="47.32" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / rolling_robust / Recall: 0.0500; flagged rows 219, TP 51, FP 168, events 7/8, FP episodes 45</title><rect x="545.20" y="516.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="530.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.050</text>
+<rect x="553.20" y="537.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="537.00" width="10.16" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / rolling_robust / F1: 0.0823; flagged rows 219, TP 51, FP 168, events 7/8, FP episodes 45</title><rect x="774.40" y="516.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="530.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.082</text>
+<rect x="782.40" y="537.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="537.00" width="16.73" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / rolling_robust / FPR: 0.0317; flagged rows 219, TP 51, FP 168, events 7/8, FP episodes 45</title><rect x="1003.60" y="516.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="530.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.032</text>
+<rect x="1011.60" y="537.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="537.00" width="6.44" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / rolling_robust / Event recall: 0.8750; flagged rows 219, TP 51, FP 168, events 7/8, FP episodes 45</title><rect x="1232.80" y="516.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="530.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="537.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="537.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="578.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">PCA residual — ML</text>
+<g><title>SIM-ROUTER-001 / pca_reconstruction / Precision: 0.7016; flagged rows 516, TP 362, FP 154, events 7/8, FP episodes 32</title><rect x="316.00" y="556.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="570.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.702</text>
+<rect x="324.00" y="577.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="577.00" width="142.56" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / pca_reconstruction / Recall: 0.3549; flagged rows 516, TP 362, FP 154, events 7/8, FP episodes 32</title><rect x="545.20" y="556.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="570.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.355</text>
+<rect x="553.20" y="577.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="577.00" width="72.12" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / pca_reconstruction / F1: 0.4714; flagged rows 516, TP 362, FP 154, events 7/8, FP episodes 32</title><rect x="774.40" y="556.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="570.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.471</text>
+<rect x="782.40" y="577.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="577.00" width="95.78" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / pca_reconstruction / FPR: 0.0290; flagged rows 516, TP 362, FP 154, events 7/8, FP episodes 32</title><rect x="1003.60" y="556.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="570.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.029</text>
+<rect x="1011.60" y="577.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="577.00" width="5.90" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / pca_reconstruction / Event recall: 0.8750; flagged rows 516, TP 362, FP 154, events 7/8, FP episodes 32</title><rect x="1232.80" y="556.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="570.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="577.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="577.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="618.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">Isolation Forest — ML</text>
+<g><title>SIM-ROUTER-001 / isolation_forest / Precision: 0.3404; flagged rows 614, TP 209, FP 405, events 7/8, FP episodes 70</title><rect x="316.00" y="596.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="610.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.340</text>
+<rect x="324.00" y="617.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="617.00" width="69.17" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / isolation_forest / Recall: 0.2049; flagged rows 614, TP 209, FP 405, events 7/8, FP episodes 70</title><rect x="545.20" y="596.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="610.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.205</text>
+<rect x="553.20" y="617.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="617.00" width="41.64" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / isolation_forest / F1: 0.2558; flagged rows 614, TP 209, FP 405, events 7/8, FP episodes 70</title><rect x="774.40" y="596.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="610.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.256</text>
+<rect x="782.40" y="617.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="617.00" width="51.98" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / isolation_forest / FPR: 0.0764; flagged rows 614, TP 209, FP 405, events 7/8, FP episodes 70</title><rect x="1003.60" y="596.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="610.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.076</text>
+<rect x="1011.60" y="617.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="617.00" width="15.52" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / isolation_forest / Event recall: 0.8750; flagged rows 614, TP 209, FP 405, events 7/8, FP episodes 70</title><rect x="1232.80" y="596.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="610.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="617.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="617.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="306.00" y="658.00" font-size="10.50" fill="#1f2937" text-anchor="end" font-weight="bold">kNN distance — ML</text>
+<g><title>SIM-ROUTER-001 / knn_distance / Precision: 0.5090; flagged rows 664, TP 338, FP 326, events 7/8, FP episodes 91</title><rect x="316.00" y="636.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="527.20" y="650.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.509</text>
+<rect x="324.00" y="657.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="324.00" y="657.00" width="103.44" height="7.00" fill="#2563eb" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / knn_distance / Recall: 0.3314; flagged rows 664, TP 338, FP 326, events 7/8, FP episodes 91</title><rect x="545.20" y="636.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="756.40" y="650.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.331</text>
+<rect x="553.20" y="657.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="553.20" y="657.00" width="67.33" height="7.00" fill="#0d9488" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / knn_distance / F1: 0.4014; flagged rows 664, TP 338, FP 326, events 7/8, FP episodes 91</title><rect x="774.40" y="636.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="985.60" y="650.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.401</text>
+<rect x="782.40" y="657.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="782.40" y="657.00" width="81.57" height="7.00" fill="#7c3aed" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / knn_distance / FPR: 0.0615; flagged rows 664, TP 338, FP 326, events 7/8, FP episodes 91</title><rect x="1003.60" y="636.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1214.80" y="650.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.061</text>
+<rect x="1011.60" y="657.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1011.60" y="657.00" width="12.49" height="7.00" fill="#dc2626" rx="2.00" opacity="0.92"/>
+<g><title>SIM-ROUTER-001 / knn_distance / Event recall: 0.8750; flagged rows 664, TP 338, FP 326, events 7/8, FP episodes 91</title><rect x="1232.80" y="636.00" width="219.20" height="34.00" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.00" rx="3.00"/></g>
+<text x="1444.00" y="650.00" font-size="9.50" fill="#1f2937" text-anchor="end">0.875</text>
+<rect x="1240.80" y="657.00" width="203.20" height="7.00" fill="#e2e8f0" rx="2.00"/>
+<rect x="1240.80" y="657.00" width="177.80" height="7.00" fill="#d97706" rx="2.00" opacity="0.92"/>
+<text x="28.00" y="706.00" font-size="10.00" fill="#6b7280">Bars use a 0-1 scale. FPR is over all non-active evaluation rows. Event recall uses any one flagged event sample (15 evaluation events: 7 lathe, 8 router).</text>
+<text x="28.00" y="722.00" font-size="10.00" fill="#6b7280">P3 = unchanged Phase 3 reference; ML = Phase 4. Models and thresholds use training sessions only; labels do not enter features, fitting, or thresholds. Data is simulated (seed 42).</text>
+</g>
+</svg>

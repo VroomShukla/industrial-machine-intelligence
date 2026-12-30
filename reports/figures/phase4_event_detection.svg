@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="740" viewBox="0 0 1480 740" role="img">
+<title>Phase 4 Figure 2. Evaluation event detection by method and fault type</title>
+<desc>Heatmap of the share of samples flagged inside each evaluation event for three unchanged Phase 3 baselines and three Phase 4 ML methods on each simulated machine.</desc>
+<rect x="0" y="0" width="1480" height="740" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<text x="28.00" y="30.00" font-size="17.00" fill="#1f2937" font-weight="bold">Phase 4 Figure 2. Evaluation event detection by method and fault type</text>
+<text x="28.00" y="50.00" font-size="11.00" fill="#6b7280">Each cell is the share of an event&#x27;s samples flagged by a method; a dark cell means many flagged samples. Evaluation events only.</text>
+<text x="28.00" y="82.00" font-size="10.00" fill="#6b7280">Evaluation events: 15 of 34 distinct events across simulated machines (7 lathe, 8 router). Any flagged event sample counts as detection.</text>
+<text x="425.83" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">Global z-score (P3)</text>
+<text x="613.50" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">Robust MAD (P3)</text>
+<text x="801.17" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">Rolling robust (P3)</text>
+<text x="988.83" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">PCA residual (ML)</text>
+<text x="1176.50" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">Isolation Forest (ML)</text>
+<text x="1364.17" y="101.00" font-size="8.80" fill="#1f2937" text-anchor="middle" font-weight="bold">kNN distance (ML)</text>
+<rect x="28.00" y="116.00" width="11.00" height="11.00" fill="#2563eb" rx="2.00"/>
+<text x="45.00" y="126.00" font-size="11.50" fill="#1f2937" font-weight="bold">Simulated lathe (SIM-LATHE-001) — 7 evaluation events</text>
+<rect x="28.00" y="150.00" width="9.00" height="9.00" fill="#e11d48" rx="2.00"/>
+<text x="43.00" y="159.00" font-size="9.50" fill="#1f2937">S21  EV013  inc. vibration *  (142 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV013 (increased_vibration): detected=False, flagged samples 0/142 (0.0%), latency n/a</title><rect x="336.00" y="146.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="161.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-LATHE-001-EV013 (increased_vibration): detected=False, flagged samples 0/142 (0.0%), latency n/a</title><rect x="523.67" y="146.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="161.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV013 (increased_vibration): detected=True, flagged samples 6/142 (4.2%), latency 54.0 s</title><rect x="711.33" y="146.00" width="179.67" height="23.00" fill="#d1e1fa" rx="3.00"/></g>
+<text x="801.17" y="161.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  4.2%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV013 (increased_vibration): detected=True, flagged samples 108/142 (76.1%), latency 4.0 s</title><rect x="899.00" y="146.00" width="179.67" height="23.00" fill="#2748b3" rx="3.00"/></g>
+<text x="988.83" y="161.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  76.1%</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV013 (increased_vibration): detected=True, flagged samples 5/142 (3.5%), latency 52.0 s</title><rect x="1086.67" y="146.00" width="179.67" height="23.00" fill="#d3e3fb" rx="3.00"/></g>
+<text x="1176.50" y="161.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  3.5%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV013 (increased_vibration): detected=True, flagged samples 17/142 (12.0%), latency 33.0 s</title><rect x="1274.33" y="146.00" width="179.67" height="23.00" fill="#bfd1f2" rx="3.00"/></g>
+<text x="1364.17" y="161.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  12.0%</text>
+<rect x="28.00" y="182.00" width="9.00" height="9.00" fill="#ea580c" rx="2.00"/>
+<text x="43.00" y="191.00" font-size="9.50" fill="#1f2937">S21  EV014  temp. anomaly *  (208 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV014 (temperature_anomaly): detected=False, flagged samples 0/208 (0.0%), latency n/a</title><rect x="336.00" y="178.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="193.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-LATHE-001-EV014 (temperature_anomaly): detected=False, flagged samples 0/208 (0.0%), latency n/a</title><rect x="523.67" y="178.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="193.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV014 (temperature_anomaly): detected=True, flagged samples 12/208 (5.8%), latency 32.0 s</title><rect x="711.33" y="178.00" width="179.67" height="23.00" fill="#cddef8" rx="3.00"/></g>
+<text x="801.17" y="193.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  5.8%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV014 (temperature_anomaly): detected=True, flagged samples 111/208 (53.4%), latency 56.0 s</title><rect x="899.00" y="178.00" width="179.67" height="23.00" fill="#5d79c9" rx="3.00"/></g>
+<text x="988.83" y="193.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  53.4%</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV014 (temperature_anomaly): detected=True, flagged samples 6/208 (2.9%), latency 70.0 s</title><rect x="1086.67" y="178.00" width="179.67" height="23.00" fill="#d4e4fb" rx="3.00"/></g>
+<text x="1176.50" y="193.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  2.9%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV014 (temperature_anomaly): detected=True, flagged samples 21/208 (10.1%), latency 33.0 s</title><rect x="1274.33" y="178.00" width="179.67" height="23.00" fill="#c3d5f4" rx="3.00"/></g>
+<text x="1364.17" y="193.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  10.1%</text>
+<rect x="28.00" y="214.00" width="9.00" height="9.00" fill="#0f766e" rx="2.00"/>
+<text x="43.00" y="223.00" font-size="9.50" fill="#1f2937">S24  EV015  multi-sensor *  (193 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=False, flagged samples 0/193 (0.0%), latency n/a</title><rect x="336.00" y="210.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="225.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=False, flagged samples 0/193 (0.0%), latency n/a</title><rect x="523.67" y="210.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="225.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=True, flagged samples 5/193 (2.6%), latency 3.0 s</title><rect x="711.33" y="210.00" width="179.67" height="23.00" fill="#d5e4fb" rx="3.00"/></g>
+<text x="801.17" y="225.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  2.6%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=False, flagged samples 0/193 (0.0%), latency n/a</title><rect x="899.00" y="210.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="988.83" y="225.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=True, flagged samples 3/193 (1.6%), latency 3.0 s</title><rect x="1086.67" y="210.00" width="179.67" height="23.00" fill="#d7e7fc" rx="3.00"/></g>
+<text x="1176.50" y="225.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  1.6%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV015 (multi_sensor_fault): detected=True, flagged samples 9/193 (4.7%), latency 3.0 s</title><rect x="1274.33" y="210.00" width="179.67" height="23.00" fill="#d0e0f9" rx="3.00"/></g>
+<text x="1364.17" y="225.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  4.7%</text>
+<rect x="28.00" y="246.00" width="9.00" height="9.00" fill="#7c3aed" rx="2.00"/>
+<text x="43.00" y="255.00" font-size="9.50" fill="#1f2937">S24  EV016  inc. current *  (136 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV016 (increased_current): detected=False, flagged samples 0/136 (0.0%), latency n/a</title><rect x="336.00" y="242.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="257.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-LATHE-001-EV016 (increased_current): detected=False, flagged samples 0/136 (0.0%), latency n/a</title><rect x="523.67" y="242.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="257.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV016 (increased_current): detected=False, flagged samples 0/136 (0.0%), latency n/a</title><rect x="711.33" y="242.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="801.17" y="257.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV016 (increased_current): detected=False, flagged samples 0/136 (0.0%), latency n/a</title><rect x="899.00" y="242.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="988.83" y="257.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV016 (increased_current): detected=True, flagged samples 2/136 (1.5%), latency 90.0 s</title><rect x="1086.67" y="242.00" width="179.67" height="23.00" fill="#d8e7fd" rx="3.00"/></g>
+<text x="1176.50" y="257.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  1.5%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV016 (increased_current): detected=True, flagged samples 4/136 (2.9%), latency 51.0 s</title><rect x="1274.33" y="242.00" width="179.67" height="23.00" fill="#d4e4fb" rx="3.00"/></g>
+<text x="1364.17" y="257.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  2.9%</text>
+<rect x="28.00" y="278.00" width="9.00" height="9.00" fill="#ea580c" rx="2.00"/>
+<text x="43.00" y="287.00" font-size="9.50" fill="#1f2937">S25  EV017  temp. anomaly  (209 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV017 (temperature_anomaly): detected=True, flagged samples 16/209 (7.7%), latency 178.0 s</title><rect x="336.00" y="274.00" width="179.67" height="23.00" fill="#c9daf6" rx="3.00"/></g>
+<text x="425.83" y="289.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  7.7%</text>
+<g><title>robust_mad / SIM-LATHE-001-EV017 (temperature_anomaly): detected=False, flagged samples 0/209 (0.0%), latency n/a</title><rect x="523.67" y="274.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="289.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV017 (temperature_anomaly): detected=True, flagged samples 10/209 (4.8%), latency 0.0 s</title><rect x="711.33" y="274.00" width="179.67" height="23.00" fill="#d0e0f9" rx="3.00"/></g>
+<text x="801.17" y="289.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  4.8%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV017 (temperature_anomaly): detected=False, flagged samples 0/209 (0.0%), latency n/a</title><rect x="899.00" y="274.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="988.83" y="289.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV017 (temperature_anomaly): detected=True, flagged samples 24/209 (11.5%), latency 1.0 s</title><rect x="1086.67" y="274.00" width="179.67" height="23.00" fill="#c0d2f3" rx="3.00"/></g>
+<text x="1176.50" y="289.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  11.5%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV017 (temperature_anomaly): detected=True, flagged samples 19/209 (9.1%), latency 0.0 s</title><rect x="1274.33" y="274.00" width="179.67" height="23.00" fill="#c6d7f5" rx="3.00"/></g>
+<text x="1364.17" y="289.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  9.1%</text>
+<rect x="28.00" y="310.00" width="9.00" height="9.00" fill="#e11d48" rx="2.00"/>
+<text x="43.00" y="319.00" font-size="9.50" fill="#1f2937">S30  EV018  inc. vibration  (179 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 152/179 (84.9%), latency 3.0 s</title><rect x="336.00" y="306.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="425.83" y="321.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  84.9%</text>
+<g><title>robust_mad / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 156/179 (87.2%), latency 3.0 s</title><rect x="523.67" y="306.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="613.50" y="321.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  87.2%</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 11/179 (6.1%), latency 3.0 s</title><rect x="711.33" y="306.00" width="179.67" height="23.00" fill="#ccddf8" rx="3.00"/></g>
+<text x="801.17" y="321.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  6.1%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 87/179 (48.6%), latency 5.0 s</title><rect x="899.00" y="306.00" width="179.67" height="23.00" fill="#6883ce" rx="3.00"/></g>
+<text x="988.83" y="321.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  48.6%</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 57/179 (31.8%), latency 3.0 s</title><rect x="1086.67" y="306.00" width="179.67" height="23.00" fill="#90a6df" rx="3.00"/></g>
+<text x="1176.50" y="321.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  31.8%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV018 (increased_vibration): detected=True, flagged samples 91/179 (50.8%), latency 2.0 s</title><rect x="1274.33" y="306.00" width="179.67" height="23.00" fill="#637ecc" rx="3.00"/></g>
+<text x="1364.17" y="321.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  50.8%</text>
+<rect x="28.00" y="342.00" width="9.00" height="9.00" fill="#7c3aed" rx="2.00"/>
+<text x="43.00" y="351.00" font-size="9.50" fill="#1f2937">S31  EV019  inc. current  (159 samples)</text>
+<g><title>global_zscore / SIM-LATHE-001-EV019 (increased_current): detected=False, flagged samples 0/159 (0.0%), latency n/a</title><rect x="336.00" y="338.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="353.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-LATHE-001-EV019 (increased_current): detected=False, flagged samples 0/159 (0.0%), latency n/a</title><rect x="523.67" y="338.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="353.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-LATHE-001-EV019 (increased_current): detected=True, flagged samples 21/159 (13.2%), latency 75.0 s</title><rect x="711.33" y="338.00" width="179.67" height="23.00" fill="#bccef1" rx="3.00"/></g>
+<text x="801.17" y="353.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  13.2%</text>
+<g><title>pca_reconstruction / SIM-LATHE-001-EV019 (increased_current): detected=True, flagged samples 23/159 (14.5%), latency 29.0 s</title><rect x="899.00" y="338.00" width="179.67" height="23.00" fill="#b9cbf0" rx="3.00"/></g>
+<text x="988.83" y="353.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  14.5%</text>
+<g><title>isolation_forest / SIM-LATHE-001-EV019 (increased_current): detected=True, flagged samples 19/159 (11.9%), latency 17.0 s</title><rect x="1086.67" y="338.00" width="179.67" height="23.00" fill="#bfd1f2" rx="3.00"/></g>
+<text x="1176.50" y="353.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  11.9%</text>
+<g><title>knn_distance / SIM-LATHE-001-EV019 (increased_current): detected=True, flagged samples 26/159 (16.4%), latency 17.0 s</title><rect x="1274.33" y="338.00" width="179.67" height="23.00" fill="#b4c7ee" rx="3.00"/></g>
+<text x="1364.17" y="353.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  16.4%</text>
+<rect x="28.00" y="382.00" width="11.00" height="11.00" fill="#d97706" rx="2.00"/>
+<text x="45.00" y="392.00" font-size="11.50" fill="#1f2937" font-weight="bold">Simulated router (SIM-ROUTER-001) — 8 evaluation events</text>
+<rect x="28.00" y="416.00" width="9.00" height="9.00" fill="#7c3aed" rx="2.00"/>
+<text x="43.00" y="425.00" font-size="9.50" fill="#1f2937">S21  EV008  inc. current *  (140 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 122/140 (87.1%), latency 0.0 s</title><rect x="336.00" y="412.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="425.83" y="427.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  87.1%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 121/140 (86.4%), latency 0.0 s</title><rect x="523.67" y="412.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="613.50" y="427.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  86.4%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 9/140 (6.4%), latency 5.0 s</title><rect x="711.33" y="412.00" width="179.67" height="23.00" fill="#ccdcf8" rx="3.00"/></g>
+<text x="801.17" y="427.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  6.4%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 86/140 (61.4%), latency 7.0 s</title><rect x="899.00" y="412.00" width="179.67" height="23.00" fill="#4a67c1" rx="3.00"/></g>
+<text x="988.83" y="427.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  61.4%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 40/140 (28.6%), latency 0.0 s</title><rect x="1086.67" y="412.00" width="179.67" height="23.00" fill="#98ade2" rx="3.00"/></g>
+<text x="1176.50" y="427.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  28.6%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV008 (increased_current): detected=True, flagged samples 96/140 (68.6%), latency 3.0 s</title><rect x="1274.33" y="412.00" width="179.67" height="23.00" fill="#3958ba" rx="3.00"/></g>
+<text x="1364.17" y="427.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  68.6%</text>
+<rect x="28.00" y="448.00" width="9.00" height="9.00" fill="#0f766e" rx="2.00"/>
+<text x="43.00" y="457.00" font-size="9.50" fill="#1f2937">S21  EV009  multi-sensor *  (195 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 159/195 (81.5%), latency 7.0 s</title><rect x="336.00" y="444.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="425.83" y="459.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  81.5%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 158/195 (81.0%), latency 7.0 s</title><rect x="523.67" y="444.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="613.50" y="459.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  81.0%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 13/195 (6.7%), latency 9.0 s</title><rect x="711.33" y="444.00" width="179.67" height="23.00" fill="#cbdcf7" rx="3.00"/></g>
+<text x="801.17" y="459.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  6.7%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 86/195 (44.1%), latency 58.0 s</title><rect x="899.00" y="444.00" width="179.67" height="23.00" fill="#738cd2" rx="3.00"/></g>
+<text x="988.83" y="459.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  44.1%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 53/195 (27.2%), latency 10.0 s</title><rect x="1086.67" y="444.00" width="179.67" height="23.00" fill="#9bb0e3" rx="3.00"/></g>
+<text x="1176.50" y="459.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  27.2%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV009 (multi_sensor_fault): detected=True, flagged samples 113/195 (57.9%), latency 8.0 s</title><rect x="1274.33" y="444.00" width="179.67" height="23.00" fill="#526fc5" rx="3.00"/></g>
+<text x="1364.17" y="459.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  57.9%</text>
+<rect x="28.00" y="480.00" width="9.00" height="9.00" fill="#7c3aed" rx="2.00"/>
+<text x="43.00" y="489.00" font-size="9.50" fill="#1f2937">S25  EV010  inc. current  (141 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 84/141 (59.6%), latency 21.0 s</title><rect x="336.00" y="476.00" width="179.67" height="23.00" fill="#4e6bc3" rx="3.00"/></g>
+<text x="425.83" y="491.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  59.6%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 75/141 (53.2%), latency 22.0 s</title><rect x="523.67" y="476.00" width="179.67" height="23.00" fill="#5d79c9" rx="3.00"/></g>
+<text x="613.50" y="491.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  53.2%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 1/141 (0.7%), latency 104.0 s</title><rect x="711.33" y="476.00" width="179.67" height="23.00" fill="#d9e8fd" rx="3.00"/></g>
+<text x="801.17" y="491.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  0.7%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 110/141 (78.0%), latency 15.0 s</title><rect x="899.00" y="476.00" width="179.67" height="23.00" fill="#2344b1" rx="3.00"/></g>
+<text x="988.83" y="491.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  78.0%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 10/141 (7.1%), latency 7.0 s</title><rect x="1086.67" y="476.00" width="179.67" height="23.00" fill="#cadbf7" rx="3.00"/></g>
+<text x="1176.50" y="491.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  7.1%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV010 (increased_current): detected=True, flagged samples 60/141 (42.6%), latency 7.0 s</title><rect x="1274.33" y="476.00" width="179.67" height="23.00" fill="#7690d4" rx="3.00"/></g>
+<text x="1364.17" y="491.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  42.6%</text>
+<rect x="28.00" y="512.00" width="9.00" height="9.00" fill="#e11d48" rx="2.00"/>
+<text x="43.00" y="521.00" font-size="9.50" fill="#1f2937">S26  EV011  inc. vibration  (99 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV011 (increased_vibration): detected=True, flagged samples 57/99 (57.6%), latency 1.0 s</title><rect x="336.00" y="508.00" width="179.67" height="23.00" fill="#5370c5" rx="3.00"/></g>
+<text x="425.83" y="523.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  57.6%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV011 (increased_vibration): detected=True, flagged samples 60/99 (60.6%), latency 2.0 s</title><rect x="523.67" y="508.00" width="179.67" height="23.00" fill="#4c69c2" rx="3.00"/></g>
+<text x="613.50" y="523.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  60.6%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV011 (increased_vibration): detected=True, flagged samples 1/99 (1.0%), latency 78.0 s</title><rect x="711.33" y="508.00" width="179.67" height="23.00" fill="#d9e8fd" rx="3.00"/></g>
+<text x="801.17" y="523.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  1.0%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV011 (increased_vibration): detected=False, flagged samples 0/99 (0.0%), latency n/a</title><rect x="899.00" y="508.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="988.83" y="523.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV011 (increased_vibration): detected=True, flagged samples 53/99 (53.5%), latency 6.0 s</title><rect x="1086.67" y="508.00" width="179.67" height="23.00" fill="#5d78c9" rx="3.00"/></g>
+<text x="1176.50" y="523.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  53.5%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV011 (increased_vibration): detected=True, flagged samples 18/99 (18.2%), latency 12.0 s</title><rect x="1274.33" y="508.00" width="179.67" height="23.00" fill="#b0c3ec" rx="3.00"/></g>
+<text x="1364.17" y="523.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  18.2%</text>
+<rect x="28.00" y="544.00" width="9.00" height="9.00" fill="#ea580c" rx="2.00"/>
+<text x="43.00" y="553.00" font-size="9.50" fill="#1f2937">S28  EV012  temp. anomaly  (173 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 144/173 (83.2%), latency 28.0 s</title><rect x="336.00" y="540.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="425.83" y="555.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  83.2%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 145/173 (83.8%), latency 28.0 s</title><rect x="523.67" y="540.00" width="179.67" height="23.00" fill="#1e40af" rx="3.00"/></g>
+<text x="613.50" y="555.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  83.8%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 16/173 (9.2%), latency 69.0 s</title><rect x="711.33" y="540.00" width="179.67" height="23.00" fill="#c5d6f5" rx="3.00"/></g>
+<text x="801.17" y="555.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  9.2%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 138/173 (79.8%), latency 32.0 s</title><rect x="899.00" y="540.00" width="179.67" height="23.00" fill="#1f40af" rx="3.00"/></g>
+<text x="988.83" y="555.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  79.8%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 44/173 (25.4%), latency 12.0 s</title><rect x="1086.67" y="540.00" width="179.67" height="23.00" fill="#9fb4e5" rx="3.00"/></g>
+<text x="1176.50" y="555.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  25.4%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV012 (temperature_anomaly): detected=True, flagged samples 106/173 (61.3%), latency 12.0 s</title><rect x="1274.33" y="540.00" width="179.67" height="23.00" fill="#4a68c1" rx="3.00"/></g>
+<text x="1364.17" y="555.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  61.3%</text>
+<rect x="28.00" y="576.00" width="9.00" height="9.00" fill="#0f766e" rx="2.00"/>
+<text x="43.00" y="585.00" font-size="9.50" fill="#1f2937">S29  EV013  multi-sensor  (136 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 73/136 (53.7%), latency 18.0 s</title><rect x="336.00" y="572.00" width="179.67" height="23.00" fill="#5c78c9" rx="3.00"/></g>
+<text x="425.83" y="587.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  53.7%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 68/136 (50.0%), latency 18.0 s</title><rect x="523.67" y="572.00" width="179.67" height="23.00" fill="#6580cd" rx="3.00"/></g>
+<text x="613.50" y="587.00" font-size="9.00" fill="#ffffff" text-anchor="middle" font-weight="bold">detected  50.0%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 15/136 (11.0%), latency 52.0 s</title><rect x="711.33" y="572.00" width="179.67" height="23.00" fill="#c1d3f3" rx="3.00"/></g>
+<text x="801.17" y="587.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  11.0%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 8/136 (5.9%), latency 20.0 s</title><rect x="899.00" y="572.00" width="179.67" height="23.00" fill="#cddef8" rx="3.00"/></g>
+<text x="988.83" y="587.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  5.9%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 39/136 (28.7%), latency 12.0 s</title><rect x="1086.67" y="572.00" width="179.67" height="23.00" fill="#97ade2" rx="3.00"/></g>
+<text x="1176.50" y="587.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  28.7%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV013 (multi_sensor_fault): detected=True, flagged samples 33/136 (24.3%), latency 12.0 s</title><rect x="1274.33" y="572.00" width="179.67" height="23.00" fill="#a2b6e6" rx="3.00"/></g>
+<text x="1364.17" y="587.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  24.3%</text>
+<rect x="28.00" y="608.00" width="9.00" height="9.00" fill="#e11d48" rx="2.00"/>
+<text x="43.00" y="617.00" font-size="9.50" fill="#1f2937">S35  EV014  inc. vibration  (154 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 16/154 (10.4%), latency 41.0 s</title><rect x="336.00" y="604.00" width="179.67" height="23.00" fill="#c2d4f4" rx="3.00"/></g>
+<text x="425.83" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  10.4%</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 1/154 (0.6%), latency 145.0 s</title><rect x="523.67" y="604.00" width="179.67" height="23.00" fill="#d9e9fd" rx="3.00"/></g>
+<text x="613.50" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  0.6%</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 5/154 (3.2%), latency 44.0 s</title><rect x="711.33" y="604.00" width="179.67" height="23.00" fill="#d3e3fb" rx="3.00"/></g>
+<text x="801.17" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  3.2%</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 7/154 (4.5%), latency 65.0 s</title><rect x="899.00" y="604.00" width="179.67" height="23.00" fill="#d0e0fa" rx="3.00"/></g>
+<text x="988.83" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  4.5%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 10/154 (6.5%), latency 25.0 s</title><rect x="1086.67" y="604.00" width="179.67" height="23.00" fill="#ccdcf8" rx="3.00"/></g>
+<text x="1176.50" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  6.5%</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV014 (increased_vibration): detected=True, flagged samples 8/154 (5.2%), latency 25.0 s</title><rect x="1274.33" y="604.00" width="179.67" height="23.00" fill="#cfdff9" rx="3.00"/></g>
+<text x="1364.17" y="619.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  5.2%</text>
+<rect x="28.00" y="640.00" width="9.00" height="9.00" fill="#ea580c" rx="2.00"/>
+<text x="43.00" y="649.00" font-size="9.50" fill="#1f2937">S36  EV015  temp. anomaly  (122 samples)</text>
+<g><title>global_zscore / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=False, flagged samples 0/122 (0.0%), latency n/a</title><rect x="336.00" y="636.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="425.83" y="651.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>robust_mad / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=False, flagged samples 0/122 (0.0%), latency n/a</title><rect x="523.67" y="636.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="613.50" y="651.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>rolling_robust / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=False, flagged samples 0/122 (0.0%), latency n/a</title><rect x="711.33" y="636.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="801.17" y="651.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>pca_reconstruction / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=True, flagged samples 13/122 (10.7%), latency 93.0 s</title><rect x="899.00" y="636.00" width="179.67" height="23.00" fill="#c2d3f3" rx="3.00"/></g>
+<text x="988.83" y="651.00" font-size="9.00" fill="#1f2937" text-anchor="middle" font-weight="bold">detected  10.7%</text>
+<g><title>isolation_forest / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=False, flagged samples 0/122 (0.0%), latency n/a</title><rect x="1086.67" y="636.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="1176.50" y="651.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<g><title>knn_distance / SIM-ROUTER-001-EV015 (temperature_anomaly): detected=False, flagged samples 0/122 (0.0%), latency n/a</title><rect x="1274.33" y="636.00" width="179.67" height="23.00" fill="#f1f5f9" rx="3.00"/></g>
+<text x="1364.17" y="651.00" font-size="9.00" fill="#6b7280" text-anchor="middle">missed  (0%)</text>
+<text x="28.00" y="684.00" font-size="9.50" fill="#6b7280">* marks events with overlap rows (active_event_count = 2); all their flagged samples count for the event.</text>
+<text x="28.00" y="694.00" font-size="10.00" fill="#6b7280">P3 = unchanged Phase 3 reference; ML = Phase 4. Per-event counts, flagged sample shares, and latency are in comparison_per_event_detection.csv.</text>
+<text x="28.00" y="710.00" font-size="10.00" fill="#6b7280">Synthetic labels do not enter features, fitting, or thresholds; annotations are not confirmed physical faults. Data is simulated (seed 42).</text>
+</g>
+</svg>

@@ -7,10 +7,12 @@ data/raw/*
 data/processed/*
 data/analysis/*
 data/baselines/*
+data/ml/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/analysis/.gitkeep
 !data/baselines/.gitkeep
+!data/ml/.gitkeep
 .DS_Store
 Thumbs.db
 
