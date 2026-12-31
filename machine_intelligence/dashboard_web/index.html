@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Local read-only dashboard for simulated industrial machine data.">
+  <title>Industrial Machine Intelligence — Simulated Data Dashboard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/dashboard.css">
+  <script src="/static/dashboard-core.js" defer></script>
+  <script src="/static/dashboard-overview.js" defer></script>
+  <script src="/static/dashboard-sessions.js" defer></script>
+  <script src="/static/dashboard-trends.js" defer></script>
+  <script src="/static/dashboard-events.js" defer></script>
+  <script src="/static/dashboard-baselines.js" defer></script>
+  <script src="/static/dashboard-ml.js" defer></script>
+  <script src="/static/dashboard-quality.js" defer></script>
+</head>
+<body>
+  <div class="simulation-banner" role="note" aria-label="Simulated data warning">
+    <strong>SIMULATED DATA</strong>
+    <span>Historical simulated records only. Not live telemetry. No machine connection.</span>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand">
+        <p class="brand-kicker">Phase 5 · Read-only local dashboard</p>
+        <p class="brand-title">Industrial Machine Intelligence</p>
+      </div>
+      <nav class="primary-nav" aria-label="Dashboard pages">
+        <a href="/overview" data-nav data-route="overview">Overview</a>
+        <a href="/sensor-trends" data-nav data-route="sensor-trends">Sensor Trends</a>
+        <a href="/sessions" data-nav data-route="sessions">Sessions / Utilization</a>
+        <a href="/events" data-nav data-route="events">Events / Anomaly Timelines</a>
+        <a href="/baselines" data-nav data-route="baselines">Statistical Baselines</a>
+        <a href="/ml" data-nav data-route="ml">ML / Comparisons</a>
+        <a href="/quality" data-nav data-route="quality">History / Data Quality</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="page" tabindex="-1">
+    <section class="page-heading">
+      <div class="page-heading-copy">
+        <p class="eyebrow">Phase 5 · Read-only local dashboard</p>
+        <h1>Loading dashboard…</h1>
+        <p class="lede">Historical simulated records only. Not live telemetry.</p>
+      </div>
+      <div class="tag-row" aria-label="Data status">
+        <span class="tag tag-warning">SIMULATED DATA</span>
+        <span class="tag tag-outline">Historical records</span>
+        <span class="tag tag-outline">Not live telemetry</span>
+      </div>
+    </section>
+    <noscript>
+      <div class="notice notice-error">This dashboard needs JavaScript. The API remains read-only and local.</div>
+    </noscript>
+    <p class="loading" role="status">Loading dashboard data…</p>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Read-only:</strong> this dashboard reads existing simulated outputs and never changes them.</p>
+    <p>All records are simulated historical data, not live telemetry. Sensor units are not documented.</p>
+  </footer>
+</body>
+</html>
